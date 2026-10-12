@@ -17,3 +17,9 @@
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
 | Stores profile pic, name, phone number etc. <br>Stores device id for entrants, username and password for owners and admins| Campsite <br>Lottery|
+
+## Listing Model
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Contains an instance of the Firebase database <br>Stores a local copy of the Listings collection||
