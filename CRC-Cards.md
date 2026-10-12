@@ -4,7 +4,7 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Stores campsite name, photo, description etc.| Lottery|
+| Stores campsite name, photo, description etc. <br>Stores the owner of the campsite| Lottery <br>Profile|
 
 ## Lottery
 
@@ -16,4 +16,4 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Stores profile pic, name, phone number etc. <br>Stores device id for entrants, username and password for owners and admins| Campsite <br>Profile|
+| Stores profile pic, name, phone number etc. <br>Stores device id for entrants, username and password for owners and admins| Campsite <br>Lottery|
