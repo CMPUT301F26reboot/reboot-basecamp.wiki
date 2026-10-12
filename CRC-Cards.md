@@ -18,27 +18,34 @@
 | ------------- |:-------------:|
 | Stores profile pic, name, phone number etc. <br>Stores device id for entrants, username and password for owners and admins| Campsite <br>Lottery|
 
-## ListingModel
+## DataBaseModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Contains an instance of the Firebase database <br>Stores a local copy of the Listings collection <br>Listens for changes in the Listings collection and updates the local copy |Listing|
-
-## LotteryModel
-
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Contains an instance of the Firebase database <br>Stores a local copy of the Lotteries collection <br>Listens for changes in the Lotteries collection and updates the local copy |Lottery|
-
-## ProfileModel
-
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Contains an instance of the Firebase database <br>Stores a local copy of the Profiles collection <br>Listens for changes in the Profiles collection and updates the local copy |Profiles|
+| Contains an instance of the Firebase database <br>Stores a local copy of the each collection (Listings, Lotteries, Profiles)<br>Listens for changes in these collections and updates the local copy |Listing <br>Lottery <br>Profile|
 
 ## UserListingViewModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits from ListingModel <br>Gives user screens ability to view certain Listings|Profile <br>Listing|
+| Inherits from DataBaseModel <br>Gives user screens ability to view Listings <br>Gives user screens ability to view details about a certain Listing, including its availability by checking the Lotteries collection| Lottery <br>Listing|
 
+## UserBookingViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from UserListingViewModel <br>Gives user screens ability to book dates for a Lottery they won| Lottery <br>Listing|
+
+## UserProfileViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from DataBaseModel <br>Gives user screens ability to view and change profile details|Profile|
+
+## UserLotteryViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from DataBaseModel <br>Gives user screens ability to view Lotteries, separating current Lotteries and won Lotteries <br>Gives user screens ability to change application status of current Lotteries|Profile|
+
+## Owner
