@@ -24,17 +24,24 @@
 | ------------- |:-------------:|
 | Contains an instance of the Firebase database <br>Stores a local copy of the each collection (Listings, Lotteries, Profiles)<br>Listens for changes in these collections and updates the local copy |Listing <br>Lottery <br>Profile|
 
+## ListingViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from DataBaseModel <br>Gives screens ability to view Listings <br>Gives screens ability to view details about a certain Listing, including its availability by checking the Lotteries collection| Lottery <br>Listing|
+
 ## UserListingViewModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits from DataBaseModel <br>Gives user screens ability to view Listings <br>Gives user screens ability to view details about a certain Listing, including its availability by checking the Lotteries collection| Lottery <br>Listing|
+| Inherits from ListingViewModel <br>Adds ability to search for listings based on filters| Lottery <br>Listing|
+
 
 ## UserBookingViewModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits from UserListingViewModel <br>Gives user screens ability to book dates for a Lottery they won| Lottery <br>Listing|
+| Inherits from DataBaseModel <br>Gives user screens ability to book dates for a Lottery they won| Lottery <br>Listing|
 
 ## UserProfileViewModel
 
@@ -46,6 +53,12 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits from DataBaseModel <br>Gives user screens ability to view Lotteries, separating current Lotteries and won Lotteries <br>Gives user screens ability to change application status of current Lotteries|Profile|
+| Inherits from DataBaseModel <br>Gives user screens ability to view Lotteries, separating current Lotteries and won Lotteries <br>Gives user screens ability to change application status of current Lotteries|Lottery|
 
-## Owner
+## OwnerListingViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from ListingViewModel <br>Adds ability to edit a Listing <br> Adds ability to edit a listing| Lottery <br>Listing|
+
+## OwnerLotteryViewModel
