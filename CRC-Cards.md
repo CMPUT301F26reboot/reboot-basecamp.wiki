@@ -24,6 +24,18 @@
 | ------------- |:-------------:|
 | Stores reservation dates, campsite, and reserver| Campsite|
 
+## LogEntry
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile|
+
+## NotificationManager
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Generates LogEntry objects for Joined, Won, Loss, Reservation Confirmed notifications <br> Triggers SMS alerts to all registrants when a lottery is cancelled <br>Displays push notifications (e.g., "You won the Pine Valley Retreat lottery!"). | LogEntry<br>DataBaseModel?|
+
 ## DataBaseModel
 
 | Responsibilities  | Cooperators |
@@ -103,15 +115,5 @@
 | ------------- |:-------------:|
 | Gives Admin ability to impersonate a User or Owner <br>Temporarily swaps the active session context to view the app as the target user<br> Allows the Admin to exit out of Impersonation mode | Profile|
 
-## LogEntry
 
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile|
-
-## NotificationManager
-
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Generates LogEntry objects for Joined, Won, Loss, Reservation Confirmed notifications <br> Triggers SMS alerts to all registrants when a lottery is cancelled <br>Displays push notifications (e.g., "You won the Pine Valley Retreat lottery!"). | LogEntry<br>DataBaseModel?|
 
