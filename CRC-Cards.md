@@ -71,11 +71,47 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits responsibilities from DataBaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives owner screens ability to notify lottery winners|Lottery <br>Campsite|
+| Inherits responsibilities from DataBaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives owner screens ability to notify lottery winners <br> Handles the "Cancel Lottery Draw" action: updates the Lottery status and calls NotificationManager to trigger SMS alerts to all registrants|Lottery <br>Campsite <br> NotificationManager|
 
 ##OwnerReservationViewModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
 | Inherits responsibilities from DataBaseModel <br>Gives Owner screens ability to view their all reservations <br>Gives owner screens ability to view reservations on a single campsite <br>Gives Owner screens ability to view past, present, and cancelled reservations <br> Allows owner to reject a present reservation|Reservation <br>Campsite|
+
+## AdminProfileViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from DataBaseModel <br>Gives Admin abiliy to view and manage Users and Owners<br> Handles Profile deletion requests (triggers confirmation dialogs)|Profile|
+
+## AdminListingViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from ListingViewModel <br>Adds ability to search for listings based on filters <br> Adds ability to delete Listings<br> Adds abilitiy to view and delete Listing Images| Listing|
+
+## AdminLogsViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Inherits from DataBaseModel<br> Gives Admin ability to view Notification Logs and Message Logs<br>Adds ability to filter logs (e.g., "Last 30 days")| Profile <br> Lottery <br> LogEntry?|
+
+## ImpersonationViewModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Gives Admin ability to impersonate a User or Owner <br>Temporarily swaps the active session context to view the app as the target user<br> Allows the Admin to exit out of Impersonation mode | Profile|
+
+## LogEntry
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile|
+
+## NotificationManager
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Generates LogEntry objects for Joined, Won, Loss, Reservation Confirmed notifications <br> Triggers SMS alerts to all registrants when a lottery is cancelled <br>Displays push notifications (e.g., "You won the Pine Valley Retreat lottery!"). | LogEntry<br>DataBaseModel?|
 
