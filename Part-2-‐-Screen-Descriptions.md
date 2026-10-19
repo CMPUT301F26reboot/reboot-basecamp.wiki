@@ -120,7 +120,7 @@ They can also set quotas, including the total number of winners to draw and an o
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Edit Lottery Draw Details" src="https://github.com/user-attachments/assets/cb60cb09-8e28-4ed4-b76d-a9be4602c62" />
+<img width="280" alt="Owner Edit Lottery Draw Details" src="https://github.com/user-attachments/assets/c5c1aa18-7792-44e1-bd19-e840993bda9d" />
 </td>
 <td valign="top">
 The owner can modify the details of an existing lottery. They can update the lottery title, registration window, stay dates, winner quotas, and waitlist cap.
