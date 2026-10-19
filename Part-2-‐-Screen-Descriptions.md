@@ -227,7 +227,7 @@ Campsite owners upload the geocode of their campsite location, and when user/own
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="User Sign Up" src="" />
+<img width="280" alt="UserSignUpScreen" src="https://github.com/user-attachments/assets/8b1af97a-766b-429f-ad7c-42012fee6c1a" />
 </td>
 <td valign="top">
 If the device is not recognized, the user is prompted to sign up. This collects their name, username, email address and phone number.
@@ -246,7 +246,7 @@ Clicking “here” takes them to the camp owner account creation page. They can
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="User Home Screen" src="" />
+<img width="280" alt="UserHomeScreen" src="https://github.com/user-attachments/assets/104cd70f-cfda-4ff1-9db6-db2ffe9c0a7d" />
 </td>
 <td valign="top">
 From the home screen, users can search for lotteries, view their listings and reservations, and view their notifications and profile.
@@ -381,7 +381,7 @@ Once user receives notification or clicks on the won listing, they will be taken
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="User Lottery Waitlist Screen" src="" />
+<img width="280" alt="UserLotteryWaitlistScreen (1)" src="https://github.com/user-attachments/assets/61fa29ca-7f2a-4b59-9943-15d2ddb0c62d" />
 </td>
 <td valign="top">
 The user can view the details of the listing, including the lottery duration, summary info for the location, and the waitlist.
@@ -398,7 +398,7 @@ There is a button for the user to leave the waitlist.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="reservation confirmation" src="https://github.com/user-attachments/assets/1b7bfd12-d991-4104-a06e-677344aa45a0" />
+<img width="280" alt="Reservation Confirmation" src="https://github.com/user-attachments/assets/ce00a53f-39af-4007-8d89-b39c220b0091" />
 </td>
 <td valign="top">
 User gets a notification that they have successfully confirmed a reservation and have the option to download the CSV version of the confirmation.
@@ -413,7 +413,7 @@ User gets a notification that they have successfully confirmed a reservation and
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="User Reservation Cancellation" src="" />
+<img width="280" alt="UserLostCampScreen" src="https://github.com/user-attachments/assets/71d2fb8a-6236-48c3-a9b2-142ac0cb4424" />
 </td>
 <td valign="top">
 The user gets a notification that they have successfully cancelled a reservation, with the option to download a CSV version of the confirmation.
