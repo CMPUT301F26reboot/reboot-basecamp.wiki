@@ -30,6 +30,12 @@
 | ------------- |:-------------:|
 | Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile|
 
+## Chat
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Stores a list of log entries of type message, oldest to most recent | Profile|
+
 ## NotificationManager
 
 | Responsibilities  | Cooperators |
