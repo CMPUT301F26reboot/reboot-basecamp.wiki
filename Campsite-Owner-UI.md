@@ -201,7 +201,7 @@ The owner can view the complete list of entrants on the waitlist and send a noti
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Map" src="https://github.com/user-attachments/assets/d0b7441f-3be7-4100-84f8-e1b9b40b403f" />
+<img width="280" alt="Map" src="https://github.com/user-attachments/assets/e666423a-f640-49a2-af24-892b10c8b5df" />
 </td>
 <td valign="top">
 Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map. 
