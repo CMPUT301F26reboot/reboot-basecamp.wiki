@@ -221,6 +221,39 @@ Campsite owners upload the geocode of their campsite location, and when user/own
 
 # User UI
 
+
+## User Sign Up
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="User Sign Up" src="" />
+</td>
+<td valign="top">
+If the device is not recognized, the user is prompted to sign up. This collects their name, username, email address and phone number.
+<br><br>
+Because they are recognized by their device, they don't need a password. The username is only for display purposes.
+<br><br>
+Clicking “here” takes them to the camp owner account creation page. They can also view the Policies & Guidelines before creating an account.
+<br><br>
+<b>User stories:</b> US 01.09.01, US 01.11.01
+</td>
+</tr>
+</table>
+
+## User Home Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="User Home Screen" src="" />
+</td>
+<td valign="top">
+From the home screen, users can search for lotteries, view their listings and reservations, and view their notifications and profile.
+</td>
+</tr>
+</table>
+
 ## User Profile Screen
 
 <table>
@@ -343,6 +376,23 @@ Once user receives notification or clicks on the won listing, they will be taken
 </tr>
 </table>
 
+## User Lottery Waitlist Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="User Lottery Waitlist Screen" src="" />
+</td>
+<td valign="top">
+The user can view the details of the listing, including the lottery duration, summary info for the location, and the waitlist.
+<br><br>
+There is a button for the user to leave the waitlist.
+<br><br>
+<b>User stories:</b> US 01.02.01, US 01.02.02
+</td>
+</tr>
+</table>
+
 ## User Reservation Confirmation
 
 <table>
@@ -354,6 +404,21 @@ Once user receives notification or clicks on the won listing, they will be taken
 User gets a notification that they have successfully confirmed a reservation and have the option to download the CSV version of the confirmation.
 <br><br>
 <b>User Stories:</b> US 01.05.01, US 01.05.02
+</td>
+</tr>
+</table>
+
+## User Reservation Cancellation
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="User Reservation Cancellation" src="" />
+</td>
+<td valign="top">
+The user gets a notification that they have successfully cancelled a reservation, with the option to download a CSV version of the confirmation.
+<br><br>
+<b>User stories:</b> US 01.07.02
 </td>
 </tr>
 </table>
