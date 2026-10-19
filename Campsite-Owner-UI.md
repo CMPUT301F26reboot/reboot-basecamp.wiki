@@ -14,3 +14,198 @@ Clicking “here” takes them to the user account creation page.
 </td>
 </tr>
 </table>
+
+## Owner Home Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Home Screen" src="https://github.com/user-attachments/assets/2e5e94a8-381d-40c7-b008-20d35bb49290" />
+</td>
+<td valign="top">
+From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
+<br><br>
+They do not need to manage their profile, so their profile button reveals their account info.
+</td>
+</tr>
+</table>
+
+## Owner Listings Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Listings Screen" src="https://github.com/user-attachments/assets/c35fa9ce-ea85-4f9d-beb2-16a2059b437e" />
+</td>
+<td valign="top">
+The owner can view a list of their registered campsites. They can view the details for each campsite, edit its info, or access its unique QR code.
+<br><br>
+They also have the option to register a new campsite.
+<br><br>
+<b>User stories:</b> US 02.01.01, US 02.02.01
+</td>
+</tr>
+</table>
+
+## Owner Register Campsite
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Register Campsite" src="https://github.com/user-attachments/assets/51bc32f8-f162-44f0-b76f-fe5485a9611c" />
+</td>
+<td valign="top">
+The owner can register a new campsite. They can upload photos and enter basic information (site name, location, and max occupancy).
+<br><br>
+They can also write campsite descriptions and mandatory rules/policies, add tags, and pin the exact location on an interactive map.
+<br><br>
+<b>User stories:</b> US 02.01.01, US 02.01.02, US 02.11.01
+</td>
+</tr>
+</table>
+
+## Owner Campsite Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Campsite Details" src="https://github.com/user-attachments/assets/4785482b-c33f-4b4a-b374-a8c059d24b9d" />
+</td>
+<td valign="top">
+The owner can view details for a specific registered campsite, including its location, occupancy limits, description, and an interactive availability calendar showing reserved vs. unbooked dates.
+<br><br>
+It also lists active reservations (e.g., guest names, dates, and group sizes), providing access to manage, message, or reject bookings.
+<br><br>
+<b>User stories:</b> US 02.01.04, US 02.06.01
+</td>
+</tr>
+</table>
+
+## Owner Lotteries List
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lotteries List" src="https://github.com/user-attachments/assets/8700be0a-65d4-4203-af2c-05e43a005bd1" />
+</td>
+<td valign="top">
+The owner can view and manage all their campsite lottery events, filtered by status (Active, Completed, Cancelled).
+<br><br>
+Each lottery card displays registration dates, booking windows, winner rules, and entrant counts, with options to view the list of entrants, edit the details of the lottery draw, or create a new lottery event.
+<br><br>
+<b>User stories:</b> US 02.07.01, US 02.07.02, US 02.07.03
+</td>
+</tr>
+</table>
+
+## Owner Lottery Creation
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lottery Creation" src="https://github.com/user-attachments/assets/c30f0432-4f49-40bc-ad61-57efc08225e4" />
+</td>
+<td valign="top">
+The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows.
+<br><br>
+They can also set quotas, including the total number of winners to draw and an optional waitlist capacity cap.
+<br><br>
+<b>User stories:</b> US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
+</td>
+</tr>
+</table>
+
+## Owner Edit Lottery Draw Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Edit Lottery Draw Details" src="https://github.com/user-attachments/assets/cb60cb09-8e28-4ed4-b76d-a9be4602c62" />
+</td>
+<td valign="top">
+The owner can modify the details of an existing lottery. They can update the lottery title, registration window, stay dates, winner quotas, and waitlist cap.
+<br><br>
+They can also cancel the lottery draw.
+<br><br>
+<b>User stories:</b> US 02.04.06
+</td>
+</tr>
+</table>
+
+## Owner Reservation Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Reservation Details" src="https://github.com/user-attachments/assets/0abd2f3a-a82b-4e07-bd79-336bfb0d0ae4" />
+</td>
+<td valign="top">
+The owner can view information for a specific guest's booking, including campsite details, guest contact info (email, phone), guest count, and booked dates.
+<br><br>
+From this screen, the owner can directly message the reserving guest or reject the reservation if needed.
+<br><br>
+<b>User stories:</b> US 02.08.01, US 02.12.01
+</td>
+</tr>
+</table>
+
+## Owner Send Notification
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Send Notification" src="https://github.com/user-attachments/assets/f9a7b332-024e-4cd6-b268-9564fac80f47" />
+</td>
+<td valign="top">
+The owner can send broadcast push notifications to all entrants on a lottery waitlist for a specific campsite event.
+<br><br>
+<b>User stories:</b> US 02.10.01
+</td>
+</tr>
+</table>
+
+## Owner Notification History
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Notification History" src="https://github.com/user-attachments/assets/987707ae-b8e0-4613-aa56-175fefe34c18" />
+</td>
+<td valign="top">
+The owner can view a complete log of all notifications previously sent to waitlisted entrants or confirmed guests, including automatic notifications sent during draw events.
+<br><br>
+Each entry displays the target audience, timestamp, and message summary.
+<br><br>
+<b>User stories:</b> US 02.10.02, US 02.05.01
+</td>
+</tr>
+</table>
+
+## Owner Lottery Waitlist
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lottery Waitlist" src="https://github.com/user-attachments/assets/5a8e6fea-83b9-432b-85d9-84975ef40d53" />
+</td>
+<td valign="top">
+The owner can view the complete list of entrants on the waitlist and send a notification to all of them.
+<br><br>
+<b>User stories:</b> US 02.09.01
+</td>
+</tr>
+</table>
+
+## Map Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Map" src="https://github.com/user-attachments/assets/d0b7441f-3be7-4100-84f8-e1b9b40b403f" />
+</td>
+<td valign="top">
+Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map. 
+<br>
+</td>
+</tr>
+</table>
