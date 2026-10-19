@@ -1,1 +1,1 @@
-# Part 2: UI Mockups and Storyboard Sequences
+# Part 2: UI Mockups
