@@ -1,6 +1,6 @@
 Collaboration in between meetups was all through messaging.
 
-On October 18th we met up and discussed/worked on the following:
+On October 18th we met up virtually via Google Meets and discussed/worked on the following:
 
 - Briefly reviewed CRC cards
 - Went through the screens of the mockups to ensure they all met the every single user story requirement. Made adjustments where necessary.
