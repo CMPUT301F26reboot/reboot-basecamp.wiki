@@ -1,2 +1,2 @@
-<img width="3631" height="5930" alt="Descriptions (1)" src="https://github.com/user-attachments/assets/60d58658-5bce-4736-889a-8819421c126b" />
-<img width="3646" height="7805" alt="Descriptions (2)" src="https://github.com/user-attachments/assets/f18e5852-a0d0-4431-8bb8-0c043cae82c7" />
+<img width="2243" height="9606" alt="Descriptions" src="https://github.com/user-attachments/assets/0fdf70f5-5a60-43b0-b1df-dcf3edd52442" />
+<img width="2241" height="10127" alt="Descriptions (1)" src="https://github.com/user-attachments/assets/b33ce634-ea18-4fc4-8360-f45b3c366ca2" />
