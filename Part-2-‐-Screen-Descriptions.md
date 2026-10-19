@@ -1,3 +1,12 @@
+**Contents:**
+
+* [Owner UI](#owner-ui)
+* [User UI](#entrant-ui)
+* [Admin UI](#admin-ui)
+
+
+# Owner UI
+
 ## Owner Sign Up
 
 <table>
@@ -210,6 +219,8 @@ Campsite owners upload the geocode of their campsite location, and when user/own
 </tr>
 </table>
 
+# User UI
+
 ## User Profile Screen
 
 <table>
@@ -381,6 +392,8 @@ User can browse messages sent by campsite owners and view won and lost lotteries
 </td>
 </tr>
 </table>
+
+# Admin UI
 
 ## Admin Home Screen
 
