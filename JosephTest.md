@@ -7,6 +7,13 @@
 
 # Owner Sequences
 
+## Owner Sign Up
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/47de19ef-3f94-4697-a52a-1e86f720d6a6" />
+
+## Owner Viewing and Creating a Lottery
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9bbf3497-b18b-4e77-a00b-23cb63181425" />
+
+
 # User Sequences
 
 # Admin Sequences
