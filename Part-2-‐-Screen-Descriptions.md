@@ -1,7 +1,7 @@
 **Contents:**
 
 * [Owner UI](#owner-ui)
-* [User UI](#entrant-ui)
+* [User UI](#user-ui)
 * [Admin UI](#admin-ui)
 
 
