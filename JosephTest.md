@@ -30,6 +30,36 @@
 
 # User Sequences
 
+## User Sign Up
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/68f070cb-3ac9-4c77-9932-036b5210f3bb" />
+
+## User Searching for Campsite and Joining Lottery to View Waitlist
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/b844345e-6848-4ec3-8aba-c5a3135e72fa" />
+
+## User Wins Lottery and Reserves Campsite
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3f23b75b-07f9-4c32-80cc-7b67f382fde4" />
+
+## User Checks Cancelled Reservation Notification
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4bc8e829-4c07-4aa5-9bb3-d086b680aa4f" />
+
+## User Looks at Past Reservations and Leaves Review
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/155f57cb-59e5-4d31-be01-f42297bab91b" />
+
+## User Changes Profile and Notification Preferences
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9525d618-bb7c-4854-ba67-91ca592112bd" />
+
+## User Views App Policies & Guidelines
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/0edd3de0-1ed6-4dc4-a701-92bccb5a057b" />
+
+## QR Code Scanning
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/89751f69-7808-4a29-94e5-476def130c17" />
+
+## Map
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/1e0387ab-27f0-43c7-839e-750108d46028" />
+
+## Notifications
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/38ee60bd-da75-4c0c-b6a2-3612350183ef" />
+
 # Admin Sequences
 
 ## Admin Impersonating Owner and Sign Out
