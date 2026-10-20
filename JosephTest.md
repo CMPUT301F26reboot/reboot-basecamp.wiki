@@ -27,13 +27,14 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e92a9815-77b9-4f52-a697-583eb3e517f3" />
 
 ## Admin Browse + Remove Images
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/1cfd929b-6954-476e-b955-85fc56bd0bcd" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/46c44b7f-c270-496f-8839-ff163b1aa654" />
 
 ## Admin View Notification Log
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/f2bfb3ce-eb27-4ebf-bf52-e6ca371083fe" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9fb410fe-2ff0-4382-b180-e6e16418450e" />
 
 ## Admin View Messages Log
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/9a15a21d-781b-46e9-81ec-fbfcc5e31878" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/dd3ae999-19d2-4a8f-a4d2-517f9b7e5ffa" />
+
 
 
 
