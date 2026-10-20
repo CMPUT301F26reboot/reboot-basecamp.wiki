@@ -165,5 +165,16 @@
 | ------------- |:-------------:|
 | Gives Admin ability to impersonate a User or Owner <br>Temporarily swaps the active session context to view the app as the target user<br> Allows the Admin to exit out of Impersonation mode | Profile|
 
+## MapModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Uses open-source repo MapCompose to display a map given a location|DataBaseModel|
+
+## NavigationModel
+
+| Responsibilities  | Cooperators |
+| ------------- |:-------------:|
+| Controlls navigation between screens |All View Models|
 
 
