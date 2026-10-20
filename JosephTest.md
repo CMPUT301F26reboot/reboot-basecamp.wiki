@@ -13,6 +13,20 @@
 ## Owner Viewing and Creating a Lottery
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9bbf3497-b18b-4e77-a00b-23cb63181425" />
 
+## Owner Viewing Waitlist and Sending Message to Users
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/86945c3d-8391-4f3c-922e-97919f1a4164" />
+
+## Owner Editing Lottery
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/d8bd3cdf-d3c5-49b8-925e-e158bd819a8e" />
+
+## Owner Editing and Registering Campsite
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/1956f7ea-512a-4984-94d2-1f283d512041" />
+
+## Owner Viewing Campsite Reservation
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f3658aa9-c64c-4e83-af98-7ef15a48a4b6" />
+
+## Owner Viewing Notifications
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/bd76a87f-b0ea-43d3-b680-e3b9ff9ef318" />
 
 # User Sequences
 
