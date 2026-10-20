@@ -1,3 +1,4 @@
 ### Testing if we can export a large svg image of our sequence board
 
-<img src="Sequence Board.svg" width="500">
+[![Alt text](Sequence Board.svg)](Sequence Board.svg)
+
