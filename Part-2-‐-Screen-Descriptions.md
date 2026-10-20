@@ -12,7 +12,7 @@
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Sign Up screen" src="https://github.com/user-attachments/assets/e5caba24-8ec6-4e67-858a-337321af7cfd" />
+<img width="280" alt="OwnerSignUpScreen" src="https://github.com/user-attachments/assets/0a18ec6d-0cb5-40a8-9fcf-77c1ab744284" />
 </td>
 <td valign="top">
 If the device is not recognized, the owner is prompted to sign up. This collects their name, campsite name, email address and phone number.
@@ -522,6 +522,40 @@ The tabs at the top switch between user profiles and campsite owner profiles.
 After selecting the delete button beside a user, or campsite owner who has violated the policies, they will be given a warning message for deletion.
 <br><br>
 Back cancels and returns to the list; Confirm permanently deletes the profile.
+<br><br>
+<b>User Stories:</b> US 03.02.01, US 03.07.01
+</td>
+</tr>
+</table>
+
+## Admin Browse Campsite Owner Profiles
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="AdminOwnerProfilesScreen" src="https://github.com/user-attachments/assets/f61a4ae6-ca4e-4967-b085-3d07632a13c7" />
+</td>
+<td valign="top">
+Admin can browse campsite owner profiles after switching to the "Browse Campsite Owners" tab. They can search by name/contact info, filter by account creation date, and delete an owner's profile.
+<br><br>
+The delete button beside an owner opens a warning message for deletion.
+<br><br>
+<b>User Stories:</b> US 03.05.01
+</td>
+</tr>
+</table>
+
+## Admin Delete Campsite Owner Profile
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="AdminOwnerDeleteProfile" src="https://github.com/user-attachments/assets/c5cc45aa-2d83-4383-8d87-efecf5823430" />
+</td>
+<td valign="top">
+After selecting the delete button beside a campsite owner who has violated the policies, the admin is given a warning message for deletion.
+<br><br>
+Back cancels and returns to the list; Confirm permanently deletes the owner's profile.
 <br><br>
 <b>User Stories:</b> US 03.02.01, US 03.07.01
 </td>
