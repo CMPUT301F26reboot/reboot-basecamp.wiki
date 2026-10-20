@@ -1,8 +1,8 @@
 **Contents:**
 
-* [Owner Sequences](#owner-sequence)
-* [User Sequences](#user-sequence)
-* [Admin Sequences](#admin-sequence)
+* [Owner Sequences](#owner-sequences)
+* [User Sequences](#user-sequences)
+* [Admin Sequences](#admin-sequences)
 
 
 # Owner Sequences
