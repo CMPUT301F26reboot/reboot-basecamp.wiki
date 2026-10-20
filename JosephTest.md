@@ -18,7 +18,7 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/b97421b4-6308-4145-9a78-c9cedefaecc7" />
 
 ## Admin Delete User Profile
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/029606ca-9260-464b-99d6-78f53cd0274d" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4a450889-0fb0-41eb-bc02-76b78f479ddb" />
 
 ## Admin Delete Owner
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9536c201-a081-4236-b77d-44e62c17f718" />
