@@ -33,7 +33,7 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9fb410fe-2ff0-4382-b180-e6e16418450e" />
 
 ## Admin View Messages Log
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/dd3ae999-19d2-4a8f-a4d2-517f9b7e5ffa" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e6c4d480-9316-45d0-935b-d179b580c296" />
 
 
 
