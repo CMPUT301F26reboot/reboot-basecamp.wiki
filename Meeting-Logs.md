@@ -19,6 +19,10 @@ Went through each user story on the backlog and decided on the difficulty + prio
 
 # Oct 23, 2026
 
+### Current App architecture
+[![Missing SVG file](viewmodel_diagram.svg)](Note: Generated with Claude)
+
+
 ### Issue 1: Too many screens
 - we go over figma, every member is assigned 1 group/part of screens on sequence board
 - we pick a screen as a refrence
@@ -61,4 +65,4 @@ Models (no data flow to screen/view)
 - decouple the current backlog
 - do we assign each other tasks or do we simply pick ones to work on
 - how strict are we going to be with testing, do we need to write tests for every model with Unit Test? Is the one writing the code creating the UnitTest? Or do we just give the finished task to another member to personally test/doublce check? Do we do both?
-- 
+
