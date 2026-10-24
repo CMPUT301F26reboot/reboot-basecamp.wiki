@@ -73,13 +73,6 @@
 | ------------- |:-------------:|
 | Inherits responsibilities from ListingViewModel <br>Adds ability to search for listings based on filters <br>Adds ability to rate a certain listing| Lottery <br>Listing|
 
-
-## UserBookingViewModel
-
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Inherits responsibilities from DataBaseModel <br>Gives user screens ability to book dates for a Lottery they won <br>Creates a reservation based on those dates and adds it to the database| Lottery <br>Listing <br>Reservation|
-
 ## UserProfileViewModel
 
 | Responsibilities  | Cooperators |
@@ -102,7 +95,7 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits responsibilities from DatabaseModel <br>Based on a won lottery and a campsite in that lottery, provide dates available for reservation <br>Create a reservation based on selected dates|Reservation <br>Listing<br>Lottery <br>Profile|
+| Inherits responsibilities from DatabaseModel <br>Based on a won lottery and a campsite in that lottery, provide dates available for reservation <br>Create a reservation based on selected dates|Reservation <br>Listing <br>Lottery <br>Profile|
 
 ## UserChatViewModel
 
@@ -140,12 +133,6 @@
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
 | Inherits from DataBaseModel <br>Gives Admin abiliy to view and manage Users and Owners<br> Handles Profile deletion requests (triggers confirmation dialogs)|Profile|
-
-## OwnerChatViewModel
-
-| Responsibilities  | Cooperators |
-| ------------- |:-------------:|
-| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages to reserving entrant <br>Gives owner screens ability to create a LogEntry for the chat|Reservation <br>Profile <br>Chat <br>LogEntry|
 
 ## AdminListingViewModel
 
