@@ -66,3 +66,14 @@ Models (no data flow to screen/view)
 - do we assign each other tasks or do we simply pick ones to work on
 - how strict are we going to be with testing, do we need to write tests for every model with Unit Test? Is the one writing the code creating the UnitTest? Or do we just give the finished task to another member to personally test/doublce check? Do we do both?
 
+Meeting Solutions:
+
+Issue 1:
+-we will reduce screens as we go, communicating to the chat if we find a screen to remove/change
+Issue 2:
+Naming convention agreed upon, The file name will be the Screen name and the model and helper functions associated will be in the same file
+Issue 3:
+-we will divide tasks by screens and associated model, then assign the attached user story to the screen by our screen description page and/or wiki.
+
+We created 7 tasks/screens that encompass half of our user stories that we need to finish by project part 3, if a member has extra time to work on another screen they will add the screen to the backlog, find the associated user story with that screen and assign the user stories and new task to themselves. Once a task is finished it will be moved to the "review" column and update the chat so another member will review it. We also booked our next in person meeting. 
+
