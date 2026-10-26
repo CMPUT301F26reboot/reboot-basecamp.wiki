@@ -98,19 +98,6 @@ We created 7 tasks/screens that encompass half of our user stories that we need 
 > 
 > Move the Firebase code into a small number of repositories, one per collection. Each is a single app-wide instance that ViewModels use rather than inherit from. Listeners are created once, and only the repositories know Firebase exists.
 
-3. Project Layout. Again this was generated with Claude:
+3. Project Layout. Again this was generated with Claude: 
+<img width="446" height="224" alt="image" src="https://github.com/user-attachments/assets/4b32eec9-b8c7-403d-af04-1e22092cbd03" />
 
-> com.example.campsitereservationapp
-├── data
-│   ├── model          ← Listing, Lottery, Profile... (your current Documents)
-│   └── repository     ← ListingRepository, LotteryRepository...
-├── ui
-│   ├── user
-│   │   └── campsitedetails
-│   │       ├── UserCampsiteDetailsScreen.kt
-│   │       └── UserCampsiteDetailsViewModel.kt
-│   ├── owner/...
-│   ├── admin/...
-│   ├── components     ← shared composables (CampsiteCard, StarRating, etc.)
-│   └── navigation
-└── ui.theme
