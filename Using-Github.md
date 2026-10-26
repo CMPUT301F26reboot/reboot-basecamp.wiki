@@ -187,6 +187,6 @@ Deletes your feature branch from your fork on GitHub.
 
 
 AI USE:  
-- Please note that AI was involved in verifying my commands (added a few, removed some that were outdated/unnecessary)
-- Fixed typos
-- Formatted to appear nicely in Markdown. Was originally written in Google Docs
+- Please note that AI was involved in verifying my commands (added a few, removed some that were outdated/unnecessary).
+- Fixed typos and reworded some things.
+- Formatted to appear nicely in Markdown. Was originally written in Google Docs.
