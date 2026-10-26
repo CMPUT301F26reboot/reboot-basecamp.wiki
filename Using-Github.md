@@ -1,90 +1,189 @@
-For those unfamiliar with Github, here is what you have to do to simultaneously work on a project with others. 
+# Git Workflow Guide
 
-Firstly if you haven’t already, fork the repository and clone it. You guys have done this already with labs but just a refresher:
+For those unfamiliar with GitHub, here is what you have to do to work on the project at the same time as everyone else.
 
+---
 
-On Github: Click “Fork” in the top right when looking at the Code tab of the reboot-basecamp repository. (This makes your own version of the repo that you can make changes to without everyone seeing publicly. It allows for you to make “Pull Requests” so that others can review your code before merging it in with the main repository)
-When viewing your fork, Click the green “<> Code” button, and copy the repository url as ssh (ex. ‘git@github.com:JosephVan403/reboot-basecamp.git’)
-In your terminal, go to the directory that you would like the project and type “git clone [your repo ssh]”
+## 1. Fork and clone the repository
 
+If you haven't already, fork the repository and clone it. You've done this already in labs, but here's a refresher:
 
-Next, add the remote repository (our main repo that everyone shares) locally as upstream:
-Enter the newly cloned fork (cd reboot-basecamp)
-“git remote add upstream git@github.com:CMPUT301F26reboot/reboot-basecamp.git”
-This allows you to push/pull to the remote main repository. This is so that you can ensure that your local code is up to date with the code that everyone else uses.
-“git remote -v” 
-Allows you to view the remotes you are linked to. Origin is the name of your fork remote. Upstream is the name of the main repository remote. The fetch path allows you to pull code from that remote, the push path allows you to push code to it 
-Note: Never push changes to the upstream remote. Only ever push changes to origin.
+1. **Fork:** On GitHub, click **Fork** in the top right while viewing the **Code** tab of the `reboot-basecamp` repository.
+   This makes your own version of the repo that you can make changes to without affecting the group repo. It lets you make **Pull Requests** so that others can review your code before it's merged into the main repository.
+2. **Copy your fork's URL:** While viewing your fork, click the green **<> Code** button and copy the repository URL as **SSH** (e.g. `git@github.com:JosephVan403/reboot-basecamp.git`).
+3. **Clone:** In your terminal, go to the directory where you want the project and run:
 
-Syncing local main with group repo:
-“git switch main”
-Switches your working branch to the main branch
-“git pull upstream main”
-Pulls the code from the group repo main ( aka upstream remote main branch)
-“git push origin main”
-Pushes this updated code to your fork remotes main (aka origin remote main branch)
-Note: This should be done every time you create a new branch (feature/screen/userstory)
+   ```bash
+   git clone <your-fork-ssh-url>
+   ```
 
-(Clicking Sync fork on GitHub and then running “git pull origin main” does the same thing.) 
+---
 
+## 2. Add the group repository as `upstream`
 
-Creating feature branch
-“git switch -c feat/[user-story]”
-Prajan suggested creating a feature for every user story that we work on. Since we are working by screen, you may want to create features for every screen/functionality you add.
+Enter the newly cloned fork:
 
-Work, then commit
-“git status”
-This tells you the status of all the files you have worked on. This is important to check that the files you worked on look correct and you aren’t about to commit something you don’t want to.
-“git add .”
-This will add all the files worked on to being tracked so that they can be committed
-‘git commit -m “[message]”’
-Commits your work with a message attached. 
-Note: Commit in small chunks as you go rather than one giant commit at the end. It makes it easier to follow during pull request and allows you to revert to past commits if you wish to restart.
+```bash
+cd reboot-basecamp
+```
 
-Merge your code with main locally to fix merge conflicts
-Make sure that you are checked out (viewing) your feature branch
-“git fetch upstream”
-“git merge upstream/main”
-Fix any conflicts that arise
-Note: This should be done as frequently as possible. Ideally every time you commit so long as someone has merged a Pull Request to main. This is so that you can keep your code as up to date as possible and make a final push less likely to have merge conflicts (or at least simpler merge conflicts).
+Add the group repository (the main repo everyone shares) as a remote called `upstream`:
 
-Push your feature branch
-“git push -u origin feat/[user-story]”
-This pushes your final changes to your fork. You are not done here, because your code is not yet in the group repository. No one else can see these changes
+```bash
+git remote add upstream git@github.com:CMPUT301F26reboot/reboot-basecamp.git
+```
 
-Create the Pull Request (PR)
-Open your fork on github, and you should see a message at the top that says something like “create pull request”. Click it. 
-Make sure that it is merging from your feature branch on your fork, to the main branch on the group repository. 
-Please add detailed comments explaining what the feature is about, what changes you made, and any other info that will make looking through the changes easier. 
-Then create the pull request
+This lets you pull from the group repository so your local code stays up to date with the code everyone else is using.
 
+To view the remotes you're linked to:
 
-Notify group chat with the link to the PR so that someone can review and merge.
+```bash
+git remote -v
+```
 
-Finally, cleanup. Note: Only do this after someone has merged your pull request. If you delete your branch before they do so, then your code will be a pain in the [redacted] to recover.
-“git switch main”
-Switches your checked out branch (the branch you are viewing) from your feature branch back to main
-“git pull upstream main”
-Pulls the upstream main to your local main (which now should have your code you just pushed)
-“git push origin main”
-Updates your fork remote main branch with this newly updated local main branch
-“git branch -d feat/[user-story]”
-Deletes your feature branch since, ideally, you are done with it
-“git push origin --delete feat[user-sory]”
-Deletes your feature branch from your remote fork.
+- **origin** is your fork.
+- **upstream** is the group repository.
+- The **fetch** path is where you pull code from; the **push** path is where you push code to.
 
-Other notes:
-Open CampsiteReservationApp in android studio, not the full repo. If you don’t it will create a bunch of files in the repos root directory that you don’t want, and I don’t think it will even build anything so you can’t run the code.
-Never work on main. Always create a branch if you are about to create some code.
-If you need to make changes after creating a PR, you can simply just push those changes when you are done. No need to create a new PR, it will automatically update that PR.
+> **Note:** Never push changes to `upstream`. Only ever push to `origin`.
 
+---
 
+## 3. Sync your local `main` with the group repo
 
-Terminology:
-- Repository is basically just the project, referred to as upstream
-- Fork is your own personal version of the repository. No one else can see changes that you make to it. Also referred to as the origin
-- Remote Is the version of the repo/fork that is on github. Local is the version of the repo/fork on your laptop. When you push your changes, you are pushing your local changes to the remote.
-- Branch: There is a main branch which is the main timeline of the code. Every time you want to add a feature, you create a branch, implement your code, and then merge it back to main once you have completed the feature. 
+```bash
+git switch main
+```
+Switches your working branch to `main`.
+
+```bash
+git pull upstream main
+```
+Pulls the code from the group repo's `main` branch (the `upstream` remote's `main`).
+
+```bash
+git push origin main
+```
+Pushes the updated code to your fork's `main` branch (the `origin` remote's `main`).
+
+> **Note:** Do this every time you create a new branch (feature / screen / user story).
+>
+> Clicking **Sync fork** on GitHub and then running `git pull origin main` does the same thing.
+
+---
+
+## 4. Create a feature branch
+
+```bash
+git switch -c feat/<user-story>
+```
+
+Prajan suggested creating a feature branch for every user story we work on. Since we're working by screen, you may want to create a branch for every screen/functionality you add.
+
+---
+
+## 5. Work, then commit
+
+```bash
+git status
+```
+Shows the status of all the files you've worked on. Check this to make sure the files look correct and you aren't about to commit something you don't want to.
+
+```bash
+git add .
+```
+Stages all the files you've worked on so they can be committed.
+
+```bash
+git commit -m "Your message here"
+```
+Commits your work with a message attached.
+
+> **Note:** Commit in small chunks as you go rather than one giant commit at the end. It makes the pull request easier to follow and lets you revert to a past commit if you want to restart.
+
+---
+
+## 6. Merge the latest `main` into your branch
+
+Make sure you're checked out on (viewing) your feature branch, then run:
+
+```bash
+git fetch upstream
+git merge upstream/main
+```
+
+Fix any conflicts that come up.
+
+> **Note:** Do this as often as possible, ideally every time you commit, as long as someone has merged a pull request into `main`. This keeps your code up to date and makes your final push less likely to have merge conflicts (or at least makes them simpler).
+
+---
+
+## 7. Push your feature branch
+
+```bash
+git push -u origin feat/<user-story>
+```
+
+This pushes your changes to your fork. **You're not done yet:** your code is not in the group repository, so no one else is working with these changes.
+
+---
+
+## 8. Create the Pull Request (PR)
+
+1. Open your fork on GitHub. You should see a banner at the top with a button like **Compare & pull request**. Click it.
+2. Make sure it's merging **from your feature branch on your fork** **into the `main` branch on the group repository**.
+3. Add a detailed description explaining what the feature is about, what changes you made, and any other info that makes reviewing the changes easier.
+4. Click **Create pull request**.
+5. Post the link to the PR in the group chat so someone can review and merge it.
+
+---
+
+## 9. Clean up
+
+> **Important:** Only do this **after** someone has merged your pull request. If you delete your branch before then, your code will be a pain to recover.
+
+```bash
+git switch main
+```
+Switches your checked-out branch (the branch you're viewing) from your feature branch back to `main`.
+
+```bash
+git pull upstream main
+```
+Pulls the group repo's `main` into your local `main` (which should now include the code you just merged).
+
+```bash
+git push origin main
+```
+Updates your fork's `main` branch with your newly updated local `main`.
+
+```bash
+git branch -d feat/<user-story>
+```
+Deletes your local feature branch, since you're done with it.
+
+```bash
+git push origin --delete feat/<user-story>
+```
+Deletes your feature branch from your fork on GitHub.
+
+---
+
+## Other notes
+
+- **Open the `CampsiteReservationApp` folder in Android Studio, not the full repo.** Otherwise it creates a bunch of unwanted files in the repo's root directory, and it won't build, so you can't run the app.
+- **Never work on `main`.** Always create a branch before you start writing code.
+- **Updating a PR:** If you need to make changes after creating a PR, just commit and push them to the same branch. There's no need to create a new PR; it updates automatically.
+
+---
+
+## Terminology
+
+- **Repository:** Basically just the project. The group repository is referred to as **upstream**.
+- **Fork:** Your own personal copy of the repository. Changes you make there don't affect the group repo. Also referred to as **origin**.
+- **Remote vs. local:** The remote is the version of the repo/fork on GitHub. Local is the version on your laptop. When you push, you're sending your local changes to the remote.
+- **Branch:** `main` is the main timeline of the code. Whenever you want to add a feature, you create a branch, implement your code, and merge it back into `main` once the feature is complete.
+
 
 
 AI USE:  
