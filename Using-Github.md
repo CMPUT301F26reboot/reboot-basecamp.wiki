@@ -138,7 +138,7 @@ This pushes your changes to your fork. **You're not done yet:** your code is not
 
 ---
 
-## 9. Clean up
+## 9. Clean up (IMPORTANT: only perform after your Pull Request has been accepted)
 
 > **Important:** Only do this **after** someone has merged your pull request. If you delete your branch before then, your code will be a pain to recover.
 
