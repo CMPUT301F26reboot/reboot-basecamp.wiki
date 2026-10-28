@@ -101,3 +101,14 @@ We created 7 tasks/screens that encompass half of our user stories that we need 
 3. Project Layout. Again this was generated with Claude: 
 > <img width="446" height="224" alt="image" src="https://github.com/user-attachments/assets/4b32eec9-b8c7-403d-af04-1e22092cbd03" />
 
+#### Meeting Notes:
+Issue 1:
+- Joseph made a git info page and explained how to contribute safely with forks
+Issue 2:
+- Decided most of claude's concerns were not an issue considering our architecture
+
+Misc:
+- Everyone gave updates on their assigned sprint task
+- Decided that this meeting was too close to the last one; we planned the next one for next Tuesday, which will be finalized during the lab tomorrow. 
+
+
