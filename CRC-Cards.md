@@ -116,7 +116,7 @@
 | ------------- |:-------------:|
 | Inherits responsibilities from DataBaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives Owner screens ability to create a lottery <br>Gives Owner screens ability to edit a lottery <br>Gives owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives owner screens ability to notify lottery winners <br> Handles the "Cancel Lottery Draw" action: updates the Lottery status and calls NotificationManager to trigger SMS alerts to all registrants|Lottery <br>Listing <br>NotificationManager|
 
-##OwnerReservationViewModel
+## OwnerReservationViewModel
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
