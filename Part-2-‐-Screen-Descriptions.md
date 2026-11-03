@@ -20,6 +20,8 @@ If the device is not recognized, the owner is prompted to sign up. This collects
 Because they are recognized by their device, they don't need a password. The username is only for display purposes.
 <br><br>
 Clicking “here” takes them to the user account creation page.
+<br><br>
+<b>User stories:</b> US 01.09.01, US 01.11.01 
 </td>
 </tr>
 </table>
@@ -35,6 +37,8 @@ Clicking “here” takes them to the user account creation page.
 From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
 <br><br>
 They do not need to manage their profile, so their profile button reveals their account info.
+<br><br>
+<b>User stories:</b> US 02.01.01, US 02.03.01, US 02.10.02
 </td>
 </tr>
 </table>
@@ -216,6 +220,8 @@ The owner can view the complete list of entrants on the waitlist and send a noti
 <td valign="top">
 Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map. 
 <br>
+<br><br>
+<b>User stories:</b> US 02.01.02, US 01.01.04 
 </td>
 </tr>
 </table>
@@ -252,6 +258,8 @@ Clicking “here” takes them to the camp owner account creation page. They can
 <td valign="top">
 From the home screen, users can search for lotteries, view their listings and reservations, and view their notifications and profile.
 </td>
+<br><br>
+<b>User stories:</b> US 01.01.01, US 01.01.03, US 01.06.01, US 01.06.02  
 </tr>
 </table>
 
@@ -473,6 +481,7 @@ Admin accounts' main screen, where they navigate to managing campsites, profiles
 <br><br>
 Choosing User or Campsite Owner under Impersonate switches the admin into that account's view.
 <br><br>
+<b>User Stories:</b> US 03.11.01, US 03.12.01, US 03.08.01, US 03.04.01, US 03.05.01
 </td>
 </tr>
 </table>
