@@ -256,11 +256,10 @@ Clicking “here” takes them to the camp owner account creation page. They can
 <img width="280" alt="UserHomeScreen" src="https://github.com/user-attachments/assets/104cd70f-cfda-4ff1-9db6-db2ffe9c0a7d" />
 </td>
 <td valign="top">
-From the home screen, users can search for lotteries, view their listings and reservations, and view their notifications and profile.
-</td>
+From the home screen, users can search for campsites, view their lotteries and reservations, and view their notifications and profile.
 <br><br>
-<b>User stories:</b> US 01.01.01, US 01.01.03, US 01.06.01, US 01.06.02
-</td>  
+<b>User Stories:</b> US 01.01.01, US 01.01.03, US 01.06.01, US 01.06.02
+</td>
 </tr>
 </table>
 
