@@ -259,7 +259,8 @@ Clicking “here” takes them to the camp owner account creation page. They can
 From the home screen, users can search for lotteries, view their listings and reservations, and view their notifications and profile.
 </td>
 <br><br>
-<b>User stories:</b> US 01.01.01, US 01.01.03, US 01.06.01, US 01.06.02  
+<b>User stories:</b> US 01.01.01, US 01.01.03, US 01.06.01, US 01.06.02
+</td>  
 </tr>
 </table>
 
