@@ -89,7 +89,7 @@
 
 | Responsibilities  | Cooperators |
 | ------------- |:-------------:|
-| Inherits responsibilities from DataBaseModel <br>Allows user screens to cancel a reservation|Reservation|
+| Inherits responsibilities from ReservationViewModel <br>Allows user screens to cancel a reservation|Reservation <br>Listing <br>Profile|
 
 ## UserBookingViewModel
 
