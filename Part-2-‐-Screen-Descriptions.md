@@ -299,7 +299,7 @@ User can search for campsites by location, available dates, and occupancy. The r
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserCampsiteDetailsScreen" src="https://github.com/user-attachments/assets/26328d4d-932b-4a04-9ce6-65dd7fc4aae5" />
+<img width="280" alt="UserCampsiteDetailsScreen" src="https://github.com/user-attachments/assets/5703df48-1462-4e2c-a47f-6af3b8279425" />
 </td>
 <td valign="top">
 User can view all the details of a campsite. This includes the name, location, occupancy, owner, description, tags, date, and extra photos. They can also select the specific lottery they wish to join that the campsite is a part of.
