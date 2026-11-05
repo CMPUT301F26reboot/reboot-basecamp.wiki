@@ -114,8 +114,9 @@ Misc:
 # Nov 11, 2026
 
 #### Meeting Notes:
--everyone gave updates on what they are working on and concerns.
--planned what work is left for project P3 such as: Making sure we have half User Requirements Covered. Have KDocs for each Screen, ViewModel, and Model and Unit tests for ViewModels and Models.
+- Everyone gave updates on what they are working on and concerns.  
+- Planned what work is left for project P3 such as: Making sure we have half User Requirements Covered. Have KDocs for each Screen, ViewModel, and Model and Unit tests for ViewModels and Models.  
+- Reminded everyone to update the sequences and descriptions as we go
 -Joseph will work on the navigation and transition Screens for the demo
 
       
