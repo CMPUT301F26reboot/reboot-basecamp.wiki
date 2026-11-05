@@ -111,4 +111,11 @@ Misc:
 - Everyone gave updates on their assigned sprint task
 - Decided that this meeting was too close to the last one; we planned the next one for next Tuesday, which will be finalized during the lab tomorrow. 
 
+# Nov 11, 2026
 
+#### Meeting Notes:
+-everyone gave updates on what they are working on and concerns.
+-planned what work is left for project P3 such as: Making sure we have half User Requirements Covered. Have KDocs for each Screen, ViewModel, and Model and Unit tests for ViewModels and Models.
+-Joseph will work on the navigation and transition Screens for the demo
+
+      
