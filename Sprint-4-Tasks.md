@@ -10,7 +10,7 @@
 
 
 ### Jeel
-- OwnerCampsiteList: US 02.01.01, US 02.02.01
+- OwnerCampsiteList: US 02.01.01
 
 ### Jonathan
 - UserReservationScreen: US 01.06.01, US 01.06.02, US 01.07.01
