@@ -21,7 +21,6 @@ Because they are recognized by their device, they don't need a password. The use
 <br><br>
 Clicking “here” takes them to the user account creation page.
 <br><br>
-<b>User stories:</b> US 01.09.01, US 01.11.01 
 </td>
 </tr>
 </table>
