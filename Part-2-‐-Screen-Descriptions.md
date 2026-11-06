@@ -117,7 +117,7 @@ Each lottery card displays registration dates, booking windows, winner rules, an
 <tr>
 <td width="300" valign="top">
 
-<img width="280" alt="Owner lottery creation" src="https://github.com/user-attachments/assets/49dd4691-95ee-4076-9f68-e9ca7968cbee" />
+<img width="280" alt="Owner lottery creation" src="P3-Assets\OwnerLotteryCreation.png" />
 </td>
 <td valign="top">
 The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows.
