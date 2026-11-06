@@ -333,24 +333,54 @@ User can view the active lotteries that they are a part of. If a lottery is over
 <img width="280" alt="UserLotteriesScreen (1)" src="https://github.com/user-attachments/assets/7ec82c11-4559-4789-9ef3-eaa19604a957" />
 </td>
 <td valign="top">
-The user can view all their active and past campsite reservations. They can filter bookings by status (Reserved, Past), view reservation details and also leave a rating and review for the past reservation. They can also cancel an active reservation.
+The user can view all their active and past campsite reservations. They can filter bookings by status (Reserved, Past), view reservation details and also leave a rating for the past reservation. They can also cancel an active reservation.
 <br><br>
 <b>User Stories:</b> US 01.06.01, US 01.06.02, US 01.07.01
 </td>
 </tr>
 </table>
 
-## User Ratings Screen
+## User Reservation Screen (rating)
 
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserRateCampsiteScreen" src="https://github.com/user-attachments/assets/5b6e4e9a-14fa-4a26-938b-6f7b056807f0" />
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/1adfabf3-5a33-499d-8d8d-dae1a6b96550" />
 </td>
 <td valign="top">
 The user can rate and review a campsite after completing their stay.
 <br><br>
 <b>User Stories:</b> US 01.13.01
+</td>
+</tr>
+</table>
+
+## User Reservation Screen (Cancelling)
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/540b7617-3602-45e2-8d8b-4e4ea3b23ccb" />
+</td>
+<td valign="top">
+The user can cancel an upcoming reservation.
+<br><br>
+<b>User Stories:</b> US 01.07.01
+</td>
+</tr>
+</table>
+
+## User Reservation Details Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/56207800-4585-451b-b551-517c55258866" />
+</td>
+<td valign="top">
+The user can view the details for an upcoming reservation
+<br><br>
+<b>User Stories:</b> US 01.06.01
 </td>
 </tr>
 </table>
