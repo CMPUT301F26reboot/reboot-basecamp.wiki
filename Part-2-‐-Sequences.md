@@ -45,7 +45,10 @@
 ## User Checks Cancelled Reservation Notification (US 01.07.02)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/4bc8e829-4c07-4aa5-9bb3-d086b680aa4f" />
 
-## User Looks at Past Reservations and Leaves Review (US 01.06.02, US 01.13.01, US 01.13.01)
+## User Looks at Upcoming Reservation Details (US 01.06.01)
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/c2c357f7-0287-453a-b151-efe87be2ade8" />
+
+## User Looks at Past Reservations and Leaves Review (US 01.06.02, US 01.13.01)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/6841585e-8ba4-4a21-9a73-e41c77ca84be" />
 
 ## User Changes Profile and Notification Preferences (US 01.07.03, US 01.08.01, US 01.10.01)
