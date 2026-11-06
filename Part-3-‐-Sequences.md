@@ -101,7 +101,8 @@
 ## QR Code Scanning 
 (US 01.12.01)
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/89751f69-7808-4a29-94e5-476def130c17" />
+<img width="400" alt="Group 9 (1)" src="https://github.com/user-attachments/assets/dd59036a-4ab2-4c66-b902-d430c6a28d2e" />
+
 
 ## Map
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/20a29c3b-b56d-4520-a5f0-0f78a51ee2ee" />
