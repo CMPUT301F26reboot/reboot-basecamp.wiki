@@ -10,17 +10,17 @@
 ## Owner Sign Up (no user story for this -ask TA)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/47de19ef-3f94-4697-a52a-1e86f720d6a6" />
 
-## Owner Viewing and Creating a Lottery (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)  
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/9bbf3497-b18b-4e77-a00b-23cb63181425" />
-
+## Owner Viewing and Creating a Lottery (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)
+<img width="900" alt="Group 3" src="https://github.com/user-attachments/assets/ad4faa2f-ea21-4184-98b4-1f85112b2c62" />
+  
 ## Owner Viewing Waitlist and Sending Message to Users (US 02.09.01, US 02.10.01)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/bb5bfd41-9b95-4132-89c7-d01fe87b5b79" />
+<img width="900" alt="Group 4" src="https://github.com/user-attachments/assets/b4f33053-5354-47a4-af18-35601a3fd991" />
 
 ## Owner Editing Lottery (US 02.04.06)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/d8bd3cdf-d3c5-49b8-925e-e158bd819a8e" />
+<img width="900" alt="Group 6" src="https://github.com/user-attachments/assets/817eb83c-cd4e-42bb-a4b2-5894e5975b8a" />
 
 ## Owner Editing and Registering Campsite (US 02.01.01, US 02.01.02, US 02.11.01)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/1956f7ea-512a-4984-94d2-1f283d512041" />
+<img width="900" alt="Group 7" src="https://github.com/user-attachments/assets/ae109373-b17d-444f-955d-9316c4f06585" />
 
 ## Owner Viewing Campsite Reservation (US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03,US 02.12.01, US 02.08.01)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/2b6bbcec-1592-443b-9974-c9d5f1210444" />
