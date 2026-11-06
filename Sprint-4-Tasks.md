@@ -3,6 +3,7 @@
 
 ### Joseph
 - UserCampsiteDetailsScreen: US 01.01.05 , US 01.01.06, US 01.02.01
+- UserHomeScreen and OwnerHomeScreen
 - navigation and transition screens for Demo
 
 ### Jacob
