@@ -283,7 +283,7 @@ User can view their profile information, and edit their profile picture, name, u
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserSearchScreen" src="https://github.com/user-attachments/assets/eb5a8450-499b-42e5-8d61-e34e87b075ad" />
+<img width="280" alt="UserCampsiteSearchScreen" src="https://github.com/user-attachments/assets/6de04f96-f106-49c9-b697-a661207e7aee" />
 </td>
 <td valign="top">
 User can search for campsites by location, available dates, and occupancy. The resulting listing gives a summary of the campsite (name, location, rating, occupancy) and includes a photo. They can click on the resulting listings to view more details and to see lotteries associated with that campsite.
@@ -292,7 +292,6 @@ User can search for campsites by location, available dates, and occupancy. The r
 </td>
 </tr>
 </table>
-
 
 ## UserCampsiteDetails
 
