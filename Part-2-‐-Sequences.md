@@ -8,25 +8,26 @@
 # Owner Sequences
 
 ## Owner Sign Up (no user story for this -ask TA)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/47de19ef-3f94-4697-a52a-1e86f720d6a6" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/99f1bb62-f870-4e36-bcb6-8aa4e7442c45" />
 
 ## Owner Viewing and Creating a Lottery (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)
-<img width="900" alt="Group 3" src="https://github.com/user-attachments/assets/ad4faa2f-ea21-4184-98b4-1f85112b2c62" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/ad4faa2f-ea21-4184-98b4-1f85112b2c62" />
   
 ## Owner Viewing Waitlist and Sending Message to Users (US 02.09.01, US 02.10.01)
-<img width="900" alt="Group 4" src="https://github.com/user-attachments/assets/b4f33053-5354-47a4-af18-35601a3fd991" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/b4f33053-5354-47a4-af18-35601a3fd991" />
 
 ## Owner Editing Lottery (US 02.04.06)
-<img width="900" alt="Group 6" src="https://github.com/user-attachments/assets/817eb83c-cd4e-42bb-a4b2-5894e5975b8a" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/817eb83c-cd4e-42bb-a4b2-5894e5975b8a" />
 
 ## Owner Editing and Registering Campsite (US 02.01.01, US 02.01.02, US 02.11.01)
-<img width="900" alt="Group 7" src="https://github.com/user-attachments/assets/ae109373-b17d-444f-955d-9316c4f06585" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/ae109373-b17d-444f-955d-9316c4f06585" />
 
 ## Owner Viewing Campsite Reservation (US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03,US 02.12.01, US 02.08.01)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/2b6bbcec-1592-443b-9974-c9d5f1210444" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/57c2ba59-c030-404e-b606-a4543b9bd665" />
 
 ## Owner Viewing Notifications (US 02.10.02)
-<img width="800" alt="Slice 2" src="https://github.com/user-attachments/assets/a53bb7ba-8f0c-44ba-967e-0bfbf237e848" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f888932a-9d9b-472f-9add-83f5eefe0ad4" />
+
 
 # User Sequences
 
