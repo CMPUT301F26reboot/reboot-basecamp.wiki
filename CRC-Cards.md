@@ -16,7 +16,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores profile pic, name, phone number etc. <br>Stores device id <br>Stores type of account (Entrant, Owner, or Admin) | Listing <br>Lottery <br>Chat <br>Reservation|
+| Stores profile pic, name, email and phone number <br>Stores device id, which is also the document ID <br>Stores whether the user wants notifications | Listing <br>Lottery <br>Chat <br>Reservation|
 
 ## Reservation
 
@@ -52,7 +52,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives screens ability to create a profile and store it to the Profile collection <br>Reads device id and stores it in the profile | DatabaseModel <br>Profile |
+| Inherits responsibilities from DatabaseModel <br>Reads the device id <br>Checks whether the device already has a profile <br>Creates a profile and stores it in the Profile collection | DatabaseModel <br>Profile |
 
 ## ListingViewModel
 
@@ -82,7 +82,13 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives user screens ability to view and change profile details <br>Gives user screens ability to delete profile | DatabaseModel <br>Profile |
+| Inherits responsibilities from DatabaseModel <br>Loads the user's profile <br>Validates and saves changes to name, email and phone number <br>Changes the profile picture <br>Turns notifications on or off <br>Deletes the profile and removes the user from every lottery waitlist | DatabaseModel <br>Profile <br>Lottery |
+
+## UserSignUpViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from ProfileCreatingViewModel <br>Signs in returning devices automatically <br>Holds and validates the sign up form <br>Creates the user's profile from the form | ProfileCreatingViewModel <br>Profile |
 
 ## UserLotteryViewModel
 
