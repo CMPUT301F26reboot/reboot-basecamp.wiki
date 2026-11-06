@@ -29,7 +29,7 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/f888932a-9d9b-472f-9add-83f5eefe0ad4" />
 
 ## Owner Registering a New Campsite 
-<img width="900" height="3418" alt="Group 12" src="https://github.com/user-attachments/assets/1a9e0f67-cd74-41b8-9684-dd2c03dbf5b1" />
+<img width="900" alt="Group 12" src="https://github.com/user-attachments/assets/1a9e0f67-cd74-41b8-9684-dd2c03dbf5b1" />
 
 
 # User Sequences
