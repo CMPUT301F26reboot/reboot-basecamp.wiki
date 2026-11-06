@@ -357,7 +357,7 @@ The user can rate and review a campsite after completing their stay.
 </table>
 
 
-## User Won Selection Screen
+## UserWonSelection
 
 <table>
 <tr>
