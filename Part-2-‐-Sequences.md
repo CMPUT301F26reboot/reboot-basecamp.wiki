@@ -14,7 +14,7 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9bbf3497-b18b-4e77-a00b-23cb63181425" />
 
 ## Owner Viewing Waitlist and Sending Message to Users (US 02.09.01, US 02.10.01)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/86945c3d-8391-4f3c-922e-97919f1a4164" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/bb5bfd41-9b95-4132-89c7-d01fe87b5b79" />
 
 ## Owner Editing Lottery (US 02.04.06)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/d8bd3cdf-d3c5-49b8-925e-e158bd819a8e" />
@@ -23,10 +23,10 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/1956f7ea-512a-4984-94d2-1f283d512041" />
 
 ## Owner Viewing Campsite Reservation (US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03,US 02.12.01, US 02.08.01)
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/f3658aa9-c64c-4e83-af98-7ef15a48a4b6" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/2b6bbcec-1592-443b-9974-c9d5f1210444" />
 
 ## Owner Viewing Notifications (US 02.10.02)
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/bd76a87f-b0ea-43d3-b680-e3b9ff9ef318" />
+<img width="800" alt="Slice 2" src="https://github.com/user-attachments/assets/a53bb7ba-8f0c-44ba-967e-0bfbf237e848" />
 
 # User Sequences
 
