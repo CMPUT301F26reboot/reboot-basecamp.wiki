@@ -52,7 +52,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Reads the device id <br>Checks whether the device already has a profile <br>Creates a profile and stores it in the Profile collection | DatabaseModel <br>Profile<br>UserSignUpViewModel |
+| Inherits responsibilities from DatabaseModel <br>Reads the device id <br>Checks whether the device already has a profile <br>Creates a profile and stores it in the Profile collection | DatabaseModel <br>Profile|
 
 ## ListingViewModel
 
