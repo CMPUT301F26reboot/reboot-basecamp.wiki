@@ -63,7 +63,7 @@
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/6599111d-b61c-43d7-a601-78f7c1842d62" />
 
-User Joining Lottery from search and campsite details
+## User Joining Lottery from search and campsite details
 (US 01.01.06, US 01.01.05)
 
 <img width="900" alt="Group 8 (1)" src="https://github.com/user-attachments/assets/994ce785-f3eb-441d-a5f5-d307d1a320ee" />
