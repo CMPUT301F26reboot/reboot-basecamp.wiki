@@ -2,7 +2,7 @@
 
 Official deliverables  for Part 3. Below are the core components required for submission:
 
-* **[Screen Descriptions](./P3---Screen-Descriptions)** 
-* **[UML Class Diagram](./Part-3-UML-Class-Diagram)** 
-* **[Sequences](./Part-3-Sequences)** 
+* **[Screen Descriptions](https://github.com/CMPUT301F26reboot/reboot-basecamp/wiki/P3-%E2%80%90-Screen-Descriptions)** 
+* **[UML Class Diagram](https://github.com/CMPUT301F26reboot/reboot-basecamp/wiki/Part-3-%E2%80%90-UML-Class-Diagram)** 
+* **[Sequences](https://github.com/CMPUT301F26reboot/reboot-basecamp/wiki/Part-3-%E2%80%90-Sequences)** 
 
