@@ -11,7 +11,7 @@
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/99f1bb62-f870-4e36-bcb6-8aa4e7442c45" />
 
 ## Owner Viewing and Creating a Lottery (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/ad4faa2f-ea21-4184-98b4-1f85112b2c62" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/fa9fb464-acb5-49f7-b69c-800b5398f760" />
   
 ## Owner Viewing Waitlist and Sending Message to Users (US 02.09.01, US 02.10.01)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/b4f33053-5354-47a4-af18-35601a3fd991" />
@@ -27,6 +27,9 @@
 
 ## Owner Viewing Notifications (US 02.10.02)
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/f888932a-9d9b-472f-9add-83f5eefe0ad4" />
+
+## Owner Registering a New Campsite 
+<img width="900" height="3418" alt="Group 12" src="https://github.com/user-attachments/assets/1a9e0f67-cd74-41b8-9684-dd2c03dbf5b1" />
 
 
 # User Sequences
