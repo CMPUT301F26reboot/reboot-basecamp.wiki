@@ -447,21 +447,6 @@ User gets a notification that they have successfully confirmed a reservation and
 </tr>
 </table>
 
-## UserReservationCancellation
-
-<table>
-<tr>
-<td width="300" valign="top">
-<img width="280" alt="UserLostCampScreen" src="https://github.com/user-attachments/assets/71d2fb8a-6236-48c3-a9b2-142ac0cb4424" />
-</td>
-<td valign="top">
-The user gets a notification that they have successfully cancelled a reservation, with the option to download a CSV version of the confirmation.
-<br><br>
-<b>User stories:</b> US 01.07.02
-</td>
-</tr>
-</table>
-
 ## UserNotifications
 
 <table>
