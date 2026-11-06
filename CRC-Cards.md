@@ -4,13 +4,13 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores campsite name, photo, description etc. <br>Stores the owner of the campsite | Lottery <br>Profile <br>Reservation|
+| Stores campsite name, address, description, and maximum occupancy <br>Stores photos (Base64, the first is the cover photo), tags, and geolocation <br>Stores campsite rules and whether entrants must accept them before booking <br>Stores the average rating and number of reviews <br>Stores the owner of the campsite (owner ID and name) | Lottery <br>Profile <br>Reservation|
 
 ## Lottery
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants | Listing <br>Profile <br>Reservation|
+| Stores a title, the reservable dates, and the application window (start and end) <br>Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants <br>Stores a selected list of profiles for winning entrants <br>Stores the waitlist capacity and the number of winners to draw <br>Adds an entrant to the waiting list | Listing <br>Profile |
 
 ## Profile
 
@@ -52,7 +52,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Reads the device id <br>Checks whether the device already has a profile <br>Creates a profile and stores it in the Profile collection | DatabaseModel <br>Profile |
+| Inherits responsibilities from DatabaseModel <br>Reads the device id <br>Checks whether the device already has a profile <br>Creates a profile and stores it in the Profile collection | DatabaseModel <br>Profile<br>UserSignUpViewModel |
 
 ## ListingViewModel
 
@@ -96,11 +96,11 @@
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives user screens ability to view Lotteries, separating current Lotteries and won Lotteries <br>Gives user screens ability to change application status of current Lotteries | DatabaseModel <br>Listing <br>Lottery <br>Profile |
 
-## UserReservationViewModel
+## UserReservationsViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from ReservationViewModel <br>Allows user screens to cancel a reservation | ReservationViewModel <br>Reservation <br>Listing <br>Profile |
+| Inherits responsibilities from ReservationsViewModel <br>Allows user screens to cancel a reservation | ReservationsViewModel <br>Reservation <br>Listing <br>Profile |
 
 ## UserWonBookingViewModel
 
@@ -130,7 +130,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Publishes the form as a new Listing, or updates the existing one if editing | DatabaseModel <br>Listing |
+| Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Converts the selected photos to Base64 <br>Publishes the form as a new Listing <br>Updates the existing Listing if editing (not yet implemented) | DatabaseModel <br>Listing <br>MapViewModel <br>GeocodingViewModel |
 
 ## OwnerLotteryViewModel
 
@@ -178,7 +178,13 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Holds MapCompose (open-source map) map state and a dropped-pin location <br>Lets the owner drop a pin and move the map to given coordinates | Listing <br>OwnerCampDetailsViewModel |
+| Holds MapCompose (open-source map) map state and a dropped-pin location <br>Lets the owner drop a pin and move the map to given coordinates ||
+
+## GeocodingViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Suggests addresses (from Nominatim) as the owner types <br>Converts a chosen address into coordinates ||
 
 ## NavigationModel
 
