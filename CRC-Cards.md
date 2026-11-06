@@ -4,31 +4,31 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores campsite name, photo, description etc. <br>Stores the owner of the campsite | Lottery <br>Profile |
+| Stores campsite name, photo, description etc. <br>Stores the owner of the campsite | Lottery <br>Profile <br>Reservation|
 
 ## Lottery
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants | Listing <br>Profile |
+| Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants | Listing <br>Profile <br>Reservation|
 
 ## Profile
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores profile pic, name, phone number etc. <br>Stores device id <br>Stores type of account (Entrant, Owner, or Admin) | Listing <br>Lottery <br>Chat |
+| Stores profile pic, name, phone number etc. <br>Stores device id <br>Stores type of account (Entrant, Owner, or Admin) | Listing <br>Lottery <br>Chat <br>Reservation|
 
 ## Reservation
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores reservation dates, campsite, and reserver | Listing <br>Profile |
+| Stores reservation dates, campsite, and reserver | Listing <br>Profile|
 
 ## LogEntry
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile <br>Chat |
+| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile <br>Chat <br>NotificationManager|
 
 ## Chat
 
@@ -130,7 +130,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives Owner screens ability to create a lottery <br>Gives Owner screens ability to edit a lottery <br>Gives Owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives Owner screens ability to notify lottery winners <br>Handles the "Cancel Lottery Draw" action: updates the Lottery status and calls NotificationManager to trigger SMS alerts to all registrants | DatabaseModel <br>Lottery <br>Listing <br>NotificationManager |
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives Owner screens ability to create a lottery <br>Gives Owner screens ability to edit a lottery <br>Gives Owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives Owner screens ability to notify lottery winners <br>Handles the "Cancel Lottery Draw" action: updates the Lottery status and calls NotificationManager to trigger SMS alerts to all registrants | DatabaseModel <br>Lottery <br>Listing <br>Profile <br>NotificationManager |
 
 ## OwnerReservationViewModel
 
