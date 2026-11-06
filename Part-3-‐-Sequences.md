@@ -53,15 +53,20 @@
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/68f070cb-3ac9-4c77-9932-036b5210f3bb" />
 
-## User Searching for Campsite and Joining Lottery to View Waitlist 
-(US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02)
+## User Searching for Campsite 
+(US 01.01.01, US 01.01.02, US 01.01.03)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/b844345e-6848-4ec3-8aba-c5a3135e72fa" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/fb23b4be-daa4-4748-8bb4-426777cc386f" />
 
 ## User Wins Lottery and Reserves Campsite 
 (US 01.04.02, US 01.04.01, US 01.04.03, US 01.05.01, US 01.05.02)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/3f23b75b-07f9-4c32-80cc-7b67f382fde4" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/6599111d-b61c-43d7-a601-78f7c1842d62" />
+
+User Joining Lottery from search and campsite details
+(US 01.01.06, US 01.01.05)
+
+<img width="900" alt="Group 8 (1)" src="https://github.com/user-attachments/assets/994ce785-f3eb-441d-a5f5-d307d1a320ee" />
 
 ## User Cancels Upcoming Reservation 
 (US 01.07.01)
@@ -71,7 +76,7 @@
 ## User Checks Cancelled Reservation Notification 
 (US 01.07.02)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/4bc8e829-4c07-4aa5-9bb3-d086b680aa4f" />
+<img width="900" alt="img" src="https://github.com/user-attachments/assets/47eac6ea-16d2-4b16-b7c5-2a763e4fd5df" />
 
 ## User Looks at Upcoming Reservation Details 
 (US 01.06.01)
@@ -91,7 +96,7 @@
 ## User Views App Policies & Guidelines 
 (US 01.11.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/0edd3de0-1ed6-4dc4-a701-92bccb5a057b" />
+<img width="900" alt="Group 5" src="https://github.com/user-attachments/assets/d4439368-a831-4cea-a07b-02a027343282" />
 
 ## QR Code Scanning 
 (US 01.12.01)
@@ -99,7 +104,7 @@
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/89751f69-7808-4a29-94e5-476def130c17" />
 
 ## Map
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/1e0387ab-27f0-43c7-839e-750108d46028" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/20a29c3b-b56d-4520-a5f0-0f78a51ee2ee" />
 
 ## Notifications 
 (US 01.03.01, US 01.03.02, US 01.05.02)
