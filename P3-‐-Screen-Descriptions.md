@@ -313,9 +313,7 @@ User can view all the details of a campsite. This includes the name, location, o
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserLotteriesScreen" src="https://github.com/user-attachments/assets/6e3c3a29-6f52-4c32-889f-21d83b54736d" />
-Or, if we decide to remove the user waitlist screen:
-<img width="280" alt="UserLotteriesScreen2" src="https://github.com/user-attachments/assets/7eefdb3e-3e27-42f2-828e-c96db0aaf8b6" />
+<img width="543" height="962" alt="UserCurrentLotteriesScreen" src="https://github.com/user-attachments/assets/75c59b43-40eb-4a16-9fa0-0511419e2fb2" />
 </td>
 <td valign="top">
 User can view the active lotteries that they are a part of. If a lottery is over, it will be grayed out. They can view the waitlist and details of the lottery by clicking View Waitlist. Lotteries that they have won will have a "Claim" button to claim the campsite and dates that they want.
