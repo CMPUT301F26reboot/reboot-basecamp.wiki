@@ -362,7 +362,7 @@ The user can rate and review a campsite after completing their stay.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserSelectCampsiteScreen" src="https://github.com/user-attachments/assets/a4d6f62b-f2e4-403d-8b20-1f36ac43e7b6" />
+<img width="280" alt="UserSelectCampsiteScreen" src="P3-Assets/UserWonSelection.png"/>
 </td>
 <td valign="top">
 Once user has won a lottery and clicks "Claim" on their lotteries page, they can select which campsite from the lottery they wish to choose (if it was a multi-campsite lottery).
