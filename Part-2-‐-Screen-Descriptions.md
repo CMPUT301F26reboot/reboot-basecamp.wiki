@@ -111,7 +111,7 @@ Each lottery card displays registration dates, booking windows, winner rules, an
 </tr>
 </table>
 
-## Owner Lottery Creation
+## OwnerLotteryCreation
 
 <table>
 <tr>
