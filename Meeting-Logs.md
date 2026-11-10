@@ -149,6 +149,3 @@ Conclusion:
 
 6) Admin navigation
 - 
-
-7) Database methods
-- 
