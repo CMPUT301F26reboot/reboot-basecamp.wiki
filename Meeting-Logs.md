@@ -132,21 +132,23 @@ Issues:
 
 Conclusion:
 
-1)
+1) Maintaining UI consistency - Decomposing Screens
 - 
 
-2)
+2) Figma workflow update
 - 
 
-3)
+3) File organization
 - 
 
-4)
+4) Setting up github automatic tests for future
 - 
 
-5)
+5) Date issue
 -
 
-6)
+6) Admin navigation
 - 
-      
+
+7) Database methods
+- 
