@@ -133,19 +133,22 @@ Issues:
 Conclusion:
 
 1) Maintaining UI consistency - Decomposing Screens
-- 
+- Setup Theme folder - Colour, text font, shapes
 
 2) Figma workflow update
-- 
+- Using master components and instances
 
 3) File organization
-- 
+- every screen and viewmodel and associated components are under 1 folder
 
 4) Setting up github automatic tests for future
-- 
+- integrate it with our work
 
 5) Date issue
--
+- switching to Local Date
 
 6) Admin navigation
 - 
+
+Added issues
+- update owner and screen descriptions
