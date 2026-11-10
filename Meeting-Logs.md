@@ -111,7 +111,7 @@ Misc:
 - Everyone gave updates on their assigned sprint task
 - Decided that this meeting was too close to the last one; we planned the next one for next Tuesday, which will be finalized during the lab tomorrow. 
 
-# Nov 11, 2026
+# Nov 4, 2026
 
 #### Meeting Notes:
 - Everyone gave updates on what they are working on and concerns.  
@@ -119,4 +119,34 @@ Misc:
 - Reminded everyone to update the sequences and descriptions as we go
 -Joseph will work on the navigation and transition Screens for the demo
 
+# Nov 11, 2026:
+
+Issues:
+1) Maintaining UI consistency - Decomposing Screens
+2) Figma workflow update
+3) File organization
+4) Setting up github automatic tests for future
+5) Date issue
+6) Admin navigation
+7) Database methods
+
+Conclusion:
+
+1)
+- 
+
+2)
+- 
+
+3)
+- 
+
+4)
+- 
+
+5)
+-
+
+6)
+- 
       
