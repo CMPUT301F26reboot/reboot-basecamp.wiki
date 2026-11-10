@@ -125,7 +125,7 @@ Issues:
 1) Maintaining UI consistency - Decomposing Screens
 2) Figma workflow update
 3) File organization
-4) Setting up github automatic tests for future
+4) Setting up GitHub automatic tests for future
 5) Date issue
 6) Admin navigation
 7) Database methods
@@ -139,16 +139,16 @@ Conclusion:
 - Using master components and instances
 
 3) File organization
-- every screen and viewmodel and associated components are under 1 folder
+- every screen and view model and associated components are under 1 folder
 
-4) Setting up github automatic tests for future
+4) Setting up GitHub automatic tests for future
 - integrate it with our work
 
 5) Date issue
 - switching to Local Date
 
 6) Admin navigation
-- 
+- Update Profile class to contain information if "user" is entrant, Owner, or Admin, then show corresponding Home Screen
 
 Added issues
 - update owner and screen descriptions
