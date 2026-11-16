@@ -19,10 +19,14 @@ Jeel
 - US 02.04.06
 
 Adam
-- 
 
 Jonathan
 - OwnerReservationScreen 
 
 
-Joseph
+Joseph  
+- US 01.07.02 (Entrant Cancellation Confirmation)
+- US 01.05.01 (Entrant Reservation Confirmation)
+- US 01.05.02 (Entrant Reservation Notification/CSV)
+- US 01.03.01 (Entrant Lottery Won Notification)
+- US 01.03.02 (Entrant Lottery Loss Notification)
