@@ -19,6 +19,8 @@ Jeel
 - US 02.04.06
 
 Adam
+- Review PR #119
+- Admin Profile/Reviews/Campsite deletion user stories
 
 Jonathan
 - OwnerReservationScreen 
