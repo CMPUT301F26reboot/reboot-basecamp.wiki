@@ -1,15 +1,15 @@
 # Sprint 5 Tasks:
 
 Jacob
-- US 03.11.01
-- AdminHomeScreen
-- 02.09.01
+- US 03.11.01 - NEXT SPRINT
+- AdminHomeScreen - DONE BUT NOT REVIEWED
+- 02.09.01 - NEXT SPRINT
 
 
 Nicholas
-- US 01.14.01
-- US 02.12.01
-- MessageScreen
+- US 01.14.01 - DONE BUT NOT REVIEWED
+- US 02.12.01 - DONE BUT NOT REVIEWED
+- MessageScreen - DONE BUT NOT REVIEWED
 
 Jeel
 - Consistent Themes - ACROSS ALL SCREENS - DONE BUT THE BACK BUTTONS NEED TO BE CONSISTENT WITH EACH OTHERS 
@@ -19,16 +19,17 @@ Jeel
 - US 02.04.06 - DONE 
 
 Adam
-- Review PR #119
-- Admin Profile/Reviews/Campsite deletion user stories
+- Review PR #119 - DONE 
+- Admin Profile/Reviews/Campsite deletion user stories - BLOCKED 
+- US 01.08.02  - MOVING TO NEXT SPRINT
 
 Jonathan
-- OwnerReservationScreen 
+- OwnerReservationScreen  - MOVING TO THE NEXT SPRINT BUT WORKING ON GETTING THE FLOW CORRECT. 
 
 
 Joseph  
-- US 01.07.02 (Entrant Cancellation Confirmation)
-- US 01.05.01 (Entrant Reservation Confirmation)
-- US 01.05.02 (Entrant Reservation Notification/CSV)
-- US 01.03.01 (Entrant Lottery Won Notification)
-- US 01.03.02 (Entrant Lottery Loss Notification)
+- US 01.07.02 (Entrant Cancellation Confirmation) - MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.05.01 (Entrant Reservation Confirmation) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.05.02 (Entrant Reservation Notification/CSV) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.03.01 (Entrant Lottery Won Notification) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.03.02 (Entrant Lottery Loss Notification) -  MOVING TO THE NEXT SPRINT (Feature is important)
