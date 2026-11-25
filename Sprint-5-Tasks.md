@@ -4,6 +4,7 @@ Jacob
 - US 03.11.01 - NEXT SPRINT
 - AdminHomeScreen - DONE BUT NOT REVIEWED
 - 02.09.01 - NEXT SPRINT
+- Setup Figma to have master composables and instances to save time
 
 
 Nicholas
