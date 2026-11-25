@@ -15,3 +15,8 @@
 - ADMIN ID Setup ( COMPLETED - CONTRIBUTED TO JACOBS PR) 
 - OwnerID Setup ( UNDER REVIEW)
 - FIX Date/Calendar BUG (WORKING ON IT)
+
+## Jacob
+- US 02.09.01 (under Review)
+- US 03.11.01 (Done)
+- literally whatever is left
