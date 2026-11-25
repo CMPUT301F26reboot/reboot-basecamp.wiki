@@ -8,3 +8,10 @@
 - US 01.05.02 (Entrant Reservation Notification/CSV)  
 - US 01.03.01 (Entrant Lottery Won Notification) - COMPLETED  
 - US 01.03.02 (Entrant Lottery Loss Notification) - COMPLETED  
+
+### Jeel
+- US 01.12.01 (Entrant QR Code Scan) - COMPLETED
+- US 02.02.01 (Owner QR Code Generation) - COMPLETED
+- ADMIN ID Setup ( COMPLETED - CONTRIBUTED TO JACOBS PR) 
+- OwnerID Setup ( UNDER REVIEW)
+- FIX Date/Calendar BUG (WORKING ON IT)
