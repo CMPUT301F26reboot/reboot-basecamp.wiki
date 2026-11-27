@@ -8,8 +8,8 @@
 - US 01.05.02 (Entrant Reservation Notification/CSV)  - COMPLETED  
 - US 01.03.01 (Entrant Lottery Won Notification) - COMPLETED  
 - US 01.03.02 (Entrant Lottery Loss Notification) - COMPLETED  
-- US 02.10.01 (Campsite Owner Notify Waitlist)  
-- US 02.10.02 (Campsite Owner Sent Notifications Log) 
+- US 02.10.01 (Campsite Owner Notify Waitlist)  - UNDER REVIEW  
+- US 02.10.02 (Campsite Owner Sent Notifications Log) - UNDER REVIEW
 - US 03.08.01 (Admin Notification Logs)  
 
 ### Jeel
