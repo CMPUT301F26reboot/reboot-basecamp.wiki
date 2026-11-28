@@ -24,23 +24,11 @@
 | ------------- | ------------- |
 | Stores reservation dates, campsite, and reserver | Listing <br>Profile|
 
-## LogEntry
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Stores the log ID, timestamp, sender (System or Owner Email), recipient (User Email), message content, and log type (Notification/Message) | Profile <br>Chat <br>NotificationManager|
-
 ## Chat
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a list of log entries of type message, oldest to most recent | Profile <br>LogEntry |
-
-## NotificationManager
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Generates LogEntry objects for Joined, Won, Loss, Reservation Confirmed notifications <br>Triggers SMS alerts to all registrants when a lottery is cancelled <br>Displays push notifications (e.g., "You won the Pine Valley Retreat lottery!") | LogEntry <br>DatabaseModel <br>Profile |
+| Stores a list of messages of type message, oldest to most recent | Profile <br> Message |
 
 ## Notifications                                                                                                                                                                           
                                                                                                                                                                                              
