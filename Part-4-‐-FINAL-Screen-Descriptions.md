@@ -619,7 +619,7 @@ Each image has a "Remove Image" button that deletes only that photo, not the lis
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminNotifLogsScreen" src="https://github.com/user-attachments/assets/3188f4e3-ccac-44ec-885c-a8607d3c7495" />
+<img width="280" alt="notifications log" src="https://github.com/user-attachments/assets/3e992be6-ae4b-4f8a-b2f7-196f0f8693e3" />
 </td>
 <td valign="top">
 Admin can view a log of all notifications sent to users. They can search for notifications and filter by date. Notifications show timestamp, who sent (System or Campsite Owner name), who received the notification, and the contents of the notification. Clicking on sender/recipient takes admin to their profile.
