@@ -66,17 +66,11 @@
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives screens ability to view Listings <br>Gives screens ability to view details about a certain Listing <br>Shows a Listing's availability by checking the Lotteries collection | DatabaseModel <br>Listing <br>Lottery |
 
-## ReservationViewModel
+## ReservationsViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives screens ability to view all Reservations or just current, past, or cancelled ones for a particular entrant or listing | DatabaseModel <br>Reservation <br>Listing <br>Profile |
-
-## UserListingViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Adds ability to search for listings based on filters <br>Adds ability to rate a certain listing | DatabaseModel <br>Listing <br>Lottery |
 
 ## UserCampsiteSearchViewModel
 
@@ -96,7 +90,7 @@
 | ------------- | ------------- |
 | Inherits responsibilities from ProfileCreatingViewModel <br>Signs in returning devices automatically <br>Holds and validates the sign up form <br>Creates the user's profile from the form | ProfileCreatingViewModel <br>Profile |
 
-## UserLotteryViewModel
+## UserCurrentLotteriesViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
@@ -120,12 +114,6 @@
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Looks up a won lottery's date range and the listings tied to it <br>Formats a lottery's dates for display | DatabaseModel <br>Listing <br>Lottery |
 
-## UserChatViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages from the owner of the campsite | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>Message |
-
 ## UserCampsiteDetailsViewModel
 
 | Responsibilities | Cooperators |
@@ -138,29 +126,17 @@
 | ------------- | ------------- |                                                                                                                                                          
 | Inherits responsibilities from DatabaseModel <br>Gives user screens ability to view the entrant's notifications<br>Searches notifications by keyword <br>Marks a notification as viewed | DatabaseModel <br>Notifications |
 
-## OwnerCampDetailsViewModel
+## OwnerCampSiteRegistrationViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Converts the selected photos to Base64 <br>Publishes the form as a new Listing <br>Updates the existing Listing if editing (not yet implemented) | DatabaseModel <br>Listing <br>MapViewModel <br>GeocodingViewModel |
 
-## OwnerLotteryViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their Lotteries <br>Gives Owner screens ability to create a lottery <br>Gives Owner screens ability to edit a lottery <br>Gives Owner screens ability to view lottery details (list of applicants, deadline, etc.) <br>Gives Owner screens ability to notify lottery winners <br>Handles the "Cancel Lottery Draw" action: updates the Lottery status and calls NotificationManager to trigger SMS alerts to all registrants | DatabaseModel <br>Lottery <br>Listing <br>Profile <br>NotificationManager |
-
-## OwnerReservationViewModel
+## OwnerReservationsViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their reservations <br>Gives Owner screens ability to view reservations on a single campsite <br>Gives Owner screens ability to view past, present, and cancelled reservations <br>Allows owner to reject a present reservation | DatabaseModel <br>Reservation <br>Listing <br>Profile |
-
-## OwnerChatViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages to reserving entrant <br>Gives Owner screens ability to create a Message for the chat | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>Message |
 
 ## OwnerSendNotificationViewModel
 
@@ -168,23 +144,11 @@
 | ------------- | ------------- |                                                                                                                                                          
 | Inherits responsibilities from DatabaseModel <br>Gives Owner ability to send a notification to all lottery entrants in the waitlist | DatabaseModel <br>Lottery <br>Notifications |                                                                                                                                                                                                       
                                                                                                                                                                 
-## AdminProfileViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view and manage Users and Owners <br>Handles Profile deletion requests| DatabaseModel <br>Profile |
-
 ## AdminListingViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Adds ability to search for listings based on filters <br>Adds ability to delete Listings <br>Adds ability to view and delete Listing Images | DatabaseModel <br>Listing |
-
-## AdminLogsViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view Notification Logs and Message Logs <br>Adds ability to filter logs (e.g., "Last 30 days") | DatabaseModel <br>Profile <br>Lottery <br> Notifications <br> Message |
 
 ## AdminAccessViewModel                                                                                                                                                                    
                                                                                                                                                                                              
@@ -196,13 +160,7 @@
                                                                                                                                                                                              
 | Responsibilities | Cooperators |                                                                                                                                                         
 | ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to search for campsites <br>Deletes a campsite <br>Removes the deleted campsite from every lottery <br>Cancels future reservations at the campsite and notifies those entrants | DatabaseModel <br>UserCampsiteSearchViewModel <br>Listing <br>Lottery <br>Reservation <br>Notifications| 
-
-## AdminNotificationLogsViewModel                                                                                                                                                          
-                                                                                                                                                                                             
-| Responsibilities | Cooperators |                                                                                                                                                         
-| ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view every notification sent <br>Searches notifications by keyword <br>Gets the sender's name for each notification <br>Deletes a notification | DatabaseModel <br>Notifications <br>Profile |                                                                                                    
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to search for campsites <br>Deletes a campsite <br>Removes the deleted campsite from every lottery <br>Cancels future reservations at the campsite and notifies those entrants | DatabaseModel <br>UserCampsiteSearchViewModel <br>Listing <br>Lottery <br>Reservation <br>Notifications|                                                                                                   
                                                                                                                                                                                              
 ## AdminMessageLogViewModel                                                                                                                                                                
                                                                                                                                                                                              
@@ -216,12 +174,6 @@
 | ------------- | ------------- |                                                                                                                                                          
 | Inherits responsibilities from DatabaseModel <br>Gives Admin ability to search for profiles <br>Deletes a profile <br>Removes the deleted profile from every lottery waitlist <br>Cancels the deleted profile's unfinished reservations <br>Can Delete a profile picture | DatabaseModel <br>Profile <br>Lottery <br>Reservation |
 
-## RoleSwitchViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Gives Admin ability to be a campsite Owner and/or Entrant with their own Admin profile <br>Lets the Admin switch between the Admin, Owner, and Entrant views <br>Allows the Admin to exit back to the Admin view | DatabaseModel <br>Profile |
-
 ## MapViewModel
 
 | Responsibilities | Cooperators |
@@ -234,7 +186,7 @@
 | ------------- | ------------- |
 | Suggests addresses (from Nominatim) as the owner types <br>Converts a chosen address into coordinates|
 
-## NavigationModel
+## CampsiteReservationApp(NavHost)
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
