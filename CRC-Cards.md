@@ -243,7 +243,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Holds MapCompose (open-source map) map state and a dropped-pin location <br>Lets the owner drop a pin and move the map to given coordinates ||
+| Holds MapCompose (open-source map) map state and a dropped-pin location <br>Lets the owner drop a pin and move the map to given coordinates|
 
 ## GeocodingViewModel
 
