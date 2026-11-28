@@ -128,11 +128,11 @@ Each lottery card displays registration dates, booking windows, winner rules, an
 </div>
 </td>
 <td valign="top">
-The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows.
+The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows. The owner can also invite other campsites to join the lottery
 <br><br>
 They can also set quotas, including the total number of winners to draw and an optional waitlist capacity cap.
 <br><br>
-<b>User stories:</b> US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
+<b>User stories:</b> US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07, US 02.04.08
 </td>
 </tr>
 </table>
@@ -162,7 +162,7 @@ They can also cancel the lottery draw.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Reservation Details" src="https://github.com/user-attachments/assets/0abd2f3a-a82b-4e07-bd79-336bfb0d0ae4" />
+<img width="280" alt="reservation details" src="https://github.com/user-attachments/assets/a956c6f0-06a4-42f8-8a98-311849ba41d0" />
 </td>
 <td valign="top">
 The owner can view information for a specific guest's booking, including campsite details, guest contact info (email, phone), guest count, and booked dates.
@@ -226,7 +226,7 @@ The owner can view the complete list of entrants on the waitlist and send a noti
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Map" src="https://github.com/user-attachments/assets/e666423a-f640-49a2-af24-892b10c8b5df" />
+<img width="280" alt="MapScreen" src="https://github.com/user-attachments/assets/8668c4eb-6324-44cc-aeb6-0f79cc78fdbe" />
 </td>
 <td valign="top">
 Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map. 
@@ -279,12 +279,12 @@ From the home screen, users can search for campsites, view their lotteries and r
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserProfileScreen" src="https://github.com/user-attachments/assets/c8ce50b3-8f20-4397-84c5-83a4b5ce4de2" />
+<img width="280" alt="user profile" src="https://github.com/user-attachments/assets/ce74b336-6735-4670-8264-4960500bcf14" />
 </td>
 <td valign="top">
 User can view their profile information, and edit their profile picture, name, username, email address, and phone number, and delete their profile. They can also turn on/off notifications and view Policies & Guidelines.
 <br><br>
-<b>User Stories:</b> US 01.07.03, US 01.08.01, US 01.10.01, US 01.11.01
+<b>User Stories:</b> US 01.07.03, US 01.08.01, US 01.08.02, US 01.10.01, US 01.11.01
 </td>
 </tr>
 </table>
@@ -324,8 +324,7 @@ User can view all the details of a campsite. This includes the name, location, o
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserCurrentLotteriesScreen" src="https://github.com/user-attachments/assets/75c59b43-40eb-4a16-9fa0-0511419e2fb2" />
-<img width="280" alt="UserCurrentLotteriesScreen2" src="https://github.com/user-attachments/assets/f0d37c61-dd80-4ee8-bb2e-0456232cb878" />
+<img width="280" alt="Screenshot_20261128_115923" src="https://github.com/user-attachments/assets/e0cb04a7-0854-4940-b7cb-970342374848" />
 </td>
 <td valign="top">
 User can view the active lotteries that they are a part of. If a lottery is over, it will be grayed out. They can view the waitlist and details of the lottery by clicking View Waitlist. Lotteries that they have won will have a "Claim" button to claim the campsite and dates that they want.
@@ -340,7 +339,7 @@ User can view the active lotteries that they are a part of. If a lottery is over
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserLotteriesScreen (1)" src="https://github.com/user-attachments/assets/7ec82c11-4559-4789-9ef3-eaa19604a957" />
+<img width="280" alt="Screenshot_20261128_120103" src="https://github.com/user-attachments/assets/b69c88db-a90e-480f-9ffb-afdcc1a3d009" />
 </td>
 <td valign="top">
 The user can view all their active and past campsite reservations. They can filter bookings by status (Reserved, Past), view reservation details and also leave a rating for the past reservation. They can also cancel an active reservation.
@@ -394,6 +393,22 @@ The user can view the details for an upcoming reservation
 </td>
 </tr>
 </table>
+
+## User Message Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="user message screen" src="https://github.com/user-attachments/assets/127cc74b-b569-4e31-a7f1-4ee18e7e477f" />
+</td>
+<td valign="top">
+The user can message the owner for a reservation he has.
+<br><br>
+<b>User Stories:</b> US 01.14.01
+</td>
+</tr>
+</table>
+
 
 ## UserWonSelection
 
