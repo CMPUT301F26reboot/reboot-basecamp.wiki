@@ -64,8 +64,11 @@ They also have the option to register a new campsite.
 
 <table>
 <tr>
-<td width="300" valign="top">
-<img width="280" alt="Owner Register Campsite" src="https://github.com/user-attachments/assets/51bc32f8-f162-44f0-b76f-fe5485a9611c" />
+<td width="600" valign="top">
+<div align="center">
+<img width="280" alt="Screenshot_20261127_212945" src="https://github.com/user-attachments/assets/013aa188-09ca-4639-938a-1279ec6aaf96" />
+<img width="280" alt="Screenshot_20261127_213004" src="https://github.com/user-attachments/assets/9fecfcd3-30e1-4f2d-92a0-fb91f980d1f6" />
+</div>
 </td>
 <td valign="top">
 The owner can register a new campsite. They can upload photos and enter basic information (site name, location, and max occupancy).
@@ -82,7 +85,10 @@ They can also write campsite descriptions and mandatory rules/policies, add tags
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Campsite Details" src="https://github.com/user-attachments/assets/4785482b-c33f-4b4a-b374-a8c059d24b9d" />
+<div align="center">
+<img width="280" alt="Owner Details-1" src="https://github.com/user-attachments/assets/3c9d0dff-d8e0-4bc6-99f8-149e3ccaa296" />
+<img width="280" alt="Owner Details-2" src="https://github.com/user-attachments/assets/d647544f-6941-4ff0-b7fa-f16e89b80a41" />
+</div>
 </td>
 <td valign="top">
 The owner can view details for a specific registered campsite, including its location, occupancy limits, description, and an interactive availability calendar showing reserved vs. unbooked dates.
