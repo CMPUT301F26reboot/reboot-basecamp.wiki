@@ -84,7 +84,7 @@ They can also write campsite descriptions and mandatory rules/policies, add tags
 
 <table>
 <tr>
-<td width="300" valign="top">
+<td width="600" valign="top">
 <div align="center">
 <img width="280" alt="Owner Details-1" src="https://github.com/user-attachments/assets/3c9d0dff-d8e0-4bc6-99f8-149e3ccaa296" />
 <img width="280" alt="Owner Details-2" src="https://github.com/user-attachments/assets/d647544f-6941-4ff0-b7fa-f16e89b80a41" />
