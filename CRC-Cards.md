@@ -198,13 +198,7 @@
 | Responsibilities | Cooperators |                                                                                                                                                         
 | ------------- | ------------- |                                                                                                                                                          
 | Runs on a schedule as a GitHub Action <br>Finds lotteries whose registration has closed and that haven't been drawn <br>Picks random winners from the waitlist <br>Moves the winners to the selected list and marks the lottery as drawn <br>Creates "won" and "lost" notifications for the entrants | Lottery <br>Notifications |       
-
-
-## OwnerLotteryCreationViewModel                                                                                                                                                           
-                                                                                                                                                                                             | Responsibilities | Cooperators |                                                                                                                                                         
-| ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their own campsites and other owners' campsites <br>Creates a lottery, keeping campsites invited from other owners as pending until they accept <br>Edits a lottery <br>Cancels a lottery | DatabaseModel <br>Lottery <br>Listing |                                                         
-                                                                                                                                                                                             
+                                                                                                                                                                                                                                                
 ## OwnerLotteryListViewModel                                                                                                                                                               
                                                                                                                                                                                              
 | Responsibilities | Cooperators |                                                                                                                                                         
@@ -215,10 +209,20 @@
                                                                                                                                                                                              
 | Responsibilities | Cooperators |                                                                                                                                                         
 | ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view a lottery's entrants <br>Formats the registration window and booking stay dates <br>Gets the name of each entrant | DatabaseModel <br>Lottery <br>Profile |                                                                                                                                     
-                                                                                                                                                                                             ## CampsiteImagesViewModel                                                                                                                                                                 
-                                                                                                                                                                                             
-| Responsibilities | Cooperators |                                                                                                                                                         
-| ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view a campsite's images <br>Deletes a campsite image | DatabaseModel <br>Listing |                              
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view a lottery's entrants <br>Formats the registration window and booking stay dates <br>Gets the name of each entrant | DatabaseModel <br>Lottery <br>Profile |   
+
+
+## OwnerLotteryCreationViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from DatabaseModel <br> Gives Owner screens ability to view their own campsites and other owners' campsites <br> Creates a lottery, keeping campsites invited from other owners as pending until they accept <br> Edits a lottery <br> Cancels a lottery | DatabaseModel <br> Lottery <br> Listing |
+
+## CampsiteImagesViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from DatabaseModel <br> Gives Admin ability to view a campsite's images <br> Deletes a campsite image | DatabaseModel <br> Listing |
+                                                                                                                                  
+                                                                                                                                                                                                                         
                                                                                                                                                                                              
