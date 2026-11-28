@@ -42,6 +42,24 @@
 | ------------- | ------------- |
 | Generates LogEntry objects for Joined, Won, Loss, Reservation Confirmed notifications <br>Triggers SMS alerts to all registrants when a lottery is cancelled <br>Displays push notifications (e.g., "You won the Pine Valley Retreat lottery!") | LogEntry <br>DatabaseModel <br>Profile |
 
+## Notifications                                                                                                                                                                           
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Stores the sender ID and a list of recipient IDs <br>Stores the notification type (wonLottery, lostLottery, reserveConfirm, reserveCancel, ownerNotif) <br>Stores the subject and message <br>Stores the related lottery ID and reservation ID <br>Stores the time it was sent| Profile <br>Lottery <br>Reservation |                      
+                                                                                                                                                                                             
+## Message                                                                                                                                                                                 
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Stores the message text <br>Stores the sender ID and receiver ID <br>Stores the time it was sent | Chat <br>Profile |                                                                    
+                                                                                                                                                                                             
+## MessageScreenViewModel                                                                                                                                                                  
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Finds the Chat between an owner and an entrant, or creates one if none exists <br>Listens for new messages in the Chat, oldest to most recent <br>Sends a Message and adds it to the Chat <br>Gets the name of a profile in the Chat | DatabaseModel <br>Chat <br>Message <br>Profile |                                        
+
 ## DatabaseModel
 
 | Responsibilities | Cooperators |
@@ -126,6 +144,12 @@
 | ------------- | ------------- |
 | Inherits responsibilities from ListingViewModel <br>Loads a single Listing's details and its associated lottery cards for a given date range <br>Lets an entrant select and join a lottery | ListingViewModel <br>Listing <br>Lottery |
 
+## UserNotificationsViewModel                                                                                                                                                              
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives user screens ability to view the entrant's notifications<br>Searches notifications by keyword <br>Marks a notification as viewed | DatabaseModel <br>Notifications |
+
 ## OwnerCampDetailsViewModel
 
 | Responsibilities | Cooperators |
@@ -150,6 +174,17 @@
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages to reserving entrant <br>Gives Owner screens ability to create a LogEntry for the chat | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>LogEntry |
 
+## OwnerSendNotificationViewModel
+
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Owner ability to send a notification to all lottery entrants in the waitlist | DatabaseModel <br>Lottery <br>Notifications |              
+                                                                                                                                                                                             
+## OwnerNotifLogViewModel                                                                                                                                                                  
+                                                                                                                                                                                             | Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view the notifications the owner has sent <br>Searches the sent notifications by keyword <br>Gets the name of the lottery each notification was sent for | DatabaseModel <br>Notifications <br>Lottery | 
+
 ## AdminProfileViewModel
 
 | Responsibilities | Cooperators |
@@ -167,6 +202,36 @@
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view Notification Logs and Message Logs <br>Adds ability to filter logs (e.g., "Last 30 days") | DatabaseModel <br>Profile <br>Lottery <br>LogEntry |
+
+## AdminAccessViewModel                                                                                                                                                                    
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Checks whether this device belongs to an Admin <br>Lets the app show Admin screens only to Admins | DatabaseModel <br>Profile |         
+                                                                                                                                                                                             
+## AdminBrowseCampsiteViewModel                                                                                                                                                            
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to search for campsites <br>Deletes a campsite <br>Removes the deleted campsite from every lottery <br>Cancels future reservations at the campsite and notifies those entrants | DatabaseModel <br>UserCampsiteSearchViewModel <br>Listing <br>Lottery <br>Reservation <br>Notifications| 
+
+## AdminNotificationLogsViewModel                                                                                                                                                          
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view every notification sent <br>Searches notifications by keyword <br>Gets the sender's name for each notification <br>Deletes a notification | DatabaseModel <br>Notifications <br>Profile |                                                                                                    
+                                                                                                                                                                                             
+## AdminMessageLogViewModel                                                                                                                                                                
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view every message between owners and entrants, newest first <br>Gets the sender's and receiver's names | DatabaseModel <br>Message <br>Profile |  
+
+## AdminBrowseProfileViewModel                                                                                                                                                             
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to search for profiles <br>Deletes a profile <br>Removes the deleted profile from every lottery waitlist <br>Cancels the deleted profile's unfinished reservations <br>Can Delete a profile picture | DatabaseModel <br>Profile <br>Lottery <br>Reservation |
 
 ## RoleSwitchViewModel
 
@@ -191,3 +256,17 @@
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Controls navigation between screens | DatabaseModel <br>ListingViewModel <br>ReservationViewModel |
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ## CampsiteImagesViewModel                                                                                                                                                                 
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view a campsite's images <br>Deletes a campsite image | DatabaseModel <br>Listing |                              
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+## Draw                                                                                                                                                                                    
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Runs on a schedule as a GitHub Action <br>Finds lotteries whose registration has closed and that haven't been drawn <br>Picks random winners from the waitlist <br>Moves the winners to the selected list and marks the lottery as drawn <br>Creates "won" and "lost" notifications for the entrants | Lottery <br>Notifications |       
+
+
+
