@@ -567,7 +567,7 @@ Back cancels and returns to the list; Confirm permanently deletes the owner's pr
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" height="2424" alt="browse campsites" src="https://github.com/user-attachments/assets/d87482f2-1661-4d64-9f99-699bb220290f" />
+<img width="280" alt="browse campsites" src="https://github.com/user-attachments/assets/d87482f2-1661-4d64-9f99-699bb220290f" />
 </td>
 <td valign="top">
 Admin can browse the current listings, where they can search by location and filter by date/occupancy. They can view the details of the listing or choose to delete the listing. They can also choose to browse by images.
