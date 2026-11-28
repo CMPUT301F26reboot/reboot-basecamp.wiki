@@ -249,7 +249,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Suggests addresses (from Nominatim) as the owner types <br>Converts a chosen address into coordinates ||
+| Suggests addresses (from Nominatim) as the owner types <br>Converts a chosen address into coordinates|
 
 ## NavigationModel
 
