@@ -10,25 +10,25 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a title, the reservable dates, and the application window (start and end) <br>Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants <br>Stores a selected list of profiles for winning entrants <br>Stores the waitlist capacity and the number of winners to draw <br>Adds an entrant to the waiting list | Listing <br>Profile |
+| Stores a title, the reservable dates, and the application window (start and end) <br>Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants <br>Stores a selected list of profiles for winning entrants <br>Stores the waitlist capacity and the number of winners to draw <br>Adds an entrant to the waiting list<br> <br>Stores a list of campsites from other owners that were invited but haven't accepted yet <br>Stores whether the lottery has been cancelled | Listing <br>Profile <Draw> |
 
 ## Profile
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores profile pic, name, email and phone number <br>Stores device id, which is also the document ID <br>Stores whether the user wants notifications | Listing <br>Lottery <br>Chat <br>Reservation|
+| Stores profile pic, name, email and phone number <br>Stores device id, which is also the document ID <br>Stores whether the user wants notifications<br>Stores the user's role, which decides which home screen the app opens on  | Listing <br>Lottery <br>Chat <br>Message <br>Reservation <br>Notifications |
 
 ## Reservation
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores reservation dates, campsite, and reserver | Listing <br>Profile|
+| Stores reservation dates, campsite, and reserver <br> Stores the reservation status(reserved or cancelled)<br>Stores whether the entrant has rated the stay| Listing <br>Profile|
 
 ## Chat
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a list of messages of type message, oldest to most recent | Profile <br> Message |
+| Stores a list of messages of type message, oldest to most recent <br>Stores a list of message IDs | Profile <br> Message |
 
 ## Notifications                                                                                                                                                                           
                                                                                                                                                                                              
@@ -100,13 +100,13 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from ReservationsViewModel <br>Allows user screens to cancel a reservation | ReservationsViewModel <br>Reservation <br>Listing <br>Profile |
+| Inherits responsibilities from ReservationsViewModel <br>Filters an entrant's reservations into current, past, and cancelled <br>Allows user screens to cancel a reservation, with a confirmation dialog <br>Creates a "reservation cancelled" notification when a reservation is cancelled <br>Lets the entrant review a campsite after stay| ReservationsViewModel <br>Reservation <br>Listing <br>Notifications |
 
 ## UserWonBookingViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from ListingViewModel <br>Based on a won lottery and a campsite in that lottery, provide dates available for reservation <br>Create a reservation based on selected dates <br>Lets an entrant decline a won offer | ListingViewModel <br>Listing <br>Lottery <br>Reservation <br>Profile |
+| Inherits responsibilities from ListingViewModel <br>Based on a won lottery and a campsite in that lottery, provide dates available for reservation <br>Create a reservation based on selected dates <br>Lets an entrant decline a won offer | ListingViewModel <br>Listing <br>Lottery <br>Reservation <br>Notifications|
 
 ## UserWonSelectionViewModel
 
@@ -144,12 +144,6 @@
 | ------------- | ------------- |                                                                                                                                                          
 | Inherits responsibilities from DatabaseModel <br>Gives Owner ability to send a notification to all lottery entrants in the waitlist | DatabaseModel <br>Lottery <br>Notifications |                                                                                                                                                                                                       
                                                                                                                                                                 
-## AdminListingViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Adds ability to search for listings based on filters <br>Adds ability to delete Listings <br>Adds ability to view and delete Listing Images | DatabaseModel <br>Listing |
-
 ## AdminAccessViewModel                                                                                                                                                                    
                                                                                                                                                                                              
 | Responsibilities | Cooperators |                                                                                                                                                         
@@ -206,4 +200,25 @@
 | Runs on a schedule as a GitHub Action <br>Finds lotteries whose registration has closed and that haven't been drawn <br>Picks random winners from the waitlist <br>Moves the winners to the selected list and marks the lottery as drawn <br>Creates "won" and "lost" notifications for the entrants | Lottery <br>Notifications |       
 
 
-
+## OwnerLotteryCreationViewModel                                                                                                                                                           
+                                                                                                                                                                                             | Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their own campsites and other owners' campsites <br>Creates a lottery, keeping campsites invited from other owners as pending until they accept <br>Edits a lottery <br>Cancels a lottery | DatabaseModel <br>Lottery <br>Listing |                                                         
+                                                                                                                                                                                             
+## OwnerLotteryListViewModel                                                                                                                                                               
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view lotteries they created or joined, active ones first <br>Filters lotteries by All, Active, Completed, or Cancelled <br>Lists invitations from other owners to add a campsite to their lottery <br>Accepts or declines an invitation <br>Withdraws the owner's campsites from another owner's lottery | DatabaseModel <br>Lottery <br>Listing |                                                                                                                                          
+                                                                                                                                                                                             
+## OwnerWaitlistViewModel                                                                                                                                                                  
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view a lottery's entrants <br>Formats the registration window and booking stay dates <br>Gets the name of each entrant | DatabaseModel <br>Lottery <br>Profile |                                                                                                                                     
+                                                                                                                                                                                             ## CampsiteImagesViewModel                                                                                                                                                                 
+                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                         
+| ------------- | ------------- |                                                                                                                                                          
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view a campsite's images <br>Deletes a campsite image | DatabaseModel <br>Listing |                              
+                                                                                                                                                                                             
