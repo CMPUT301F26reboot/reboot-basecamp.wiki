@@ -52,7 +52,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Contains an instance of the Firebase database <br>Stores a local copy of each collection (Listings, Lotteries, Profiles, Reservations, Message, Chats, Notifications) <br>Listens for changes in these collections and updates the local copy | Listing <br>Lottery <br>Profile <br>Reservation <br>Notifications <br>Chat <br> Message |
+| Contains an instance of the Firebase database <br>Stores a local copy of each collection (Listings, Lotteries, Profiles, Reservations, Messages, Chats, Notifications) <br>Listens for changes in these collections and updates the local copy | Listing <br>Lottery <br>Profile <br>Reservation <br>Notifications <br>Chat <br> Message |
 
 ## ProfileCreatingViewModel
 
@@ -130,7 +130,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Converts the selected photos to Base64 <br>Publishes the form as a new Listing <br>Updates the existing Listing if editing (not yet implemented) | DatabaseModel <br>Listing <br>MapViewModel <br>GeocodingViewModel |
+| Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Converts the selected photos to Base64 <br>Publishes the form as a new Listing <br>Updates the existing Listing if editing| DatabaseModel <br>Listing <br>MapViewModel <br>GeocodingViewModel |
 
 ## OwnerReservationsViewModel
 
