@@ -31,7 +31,7 @@ Clicking “here” takes them to the user account creation page.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Home Screen" src="https://github.com/user-attachments/assets/2e5e94a8-381d-40c7-b008-20d35bb49290" />
+<img width="280"alt="Owner Home Screen" src="https://github.com/user-attachments/assets/4ed15869-3753-4a83-a5e7-d39da160a66b" />
 </td>
 <td valign="top">
 From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
