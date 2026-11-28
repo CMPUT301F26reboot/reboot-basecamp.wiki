@@ -261,11 +261,13 @@
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Controls navigation between screens | DatabaseModel <br>ListingViewModel <br>ReservationViewModel |
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ## CampsiteImagesViewModel                                                                                                                                                                 
-                                                                                                                                                                                             
-| Responsibilities | Cooperators |                                                                                                                                                         
-| ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view a campsite's images <br>Deletes a campsite image | DatabaseModel <br>Listing |                              
+
+
+## OwnerNotifLogViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from DatabaseModel<br>Gives Owner ability to view notifications sent by the owner <br>  Searches sent notifications by keyword <br>  Gets the name of the lottery associated with each notification| DatabaseModel <br> Notifications <br> Lottery|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 ## Draw                                                                                                                                                                                    
                                                                                                                                                                                              
