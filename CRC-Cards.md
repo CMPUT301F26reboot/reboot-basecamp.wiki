@@ -52,7 +52,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Contains an instance of the Firebase database <br>Stores a local copy of each collection (Listings, Lotteries, Profiles, Reservations, LogEntries, Chats) <br>Listens for changes in these collections and updates the local copy | Listing <br>Lottery <br>Profile <br>Reservation <br>LogEntry <br>Chat |
+| Contains an instance of the Firebase database <br>Stores a local copy of each collection (Listings, Lotteries, Profiles, Reservations, Message, Chats, Notifications) <br>Listens for changes in these collections and updates the local copy | Listing <br>Lottery <br>Profile <br>Reservation <br>Notifications <br>Chat <br> Message |
 
 ## ProfileCreatingViewModel
 
@@ -124,7 +124,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages from the owner of the campsite | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>LogEntry |
+| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages from the owner of the campsite | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>Message |
 
 ## UserCampsiteDetailsViewModel
 
@@ -160,7 +160,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages to reserving entrant <br>Gives Owner screens ability to create a LogEntry for the chat | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>LogEntry |
+| Inherits responsibilities from DatabaseModel <br>Based on a reservation, show messages to reserving entrant <br>Gives Owner screens ability to create a Message for the chat | DatabaseModel <br>Reservation <br>Profile <br>Chat <br>Message |
 
 ## OwnerSendNotificationViewModel
 
@@ -184,7 +184,7 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view Notification Logs and Message Logs <br>Adds ability to filter logs (e.g., "Last 30 days") | DatabaseModel <br>Profile <br>Lottery <br>LogEntry |
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view Notification Logs and Message Logs <br>Adds ability to filter logs (e.g., "Last 30 days") | DatabaseModel <br>Profile <br>Lottery <br> Notifications <br> Message |
 
 ## AdminAccessViewModel                                                                                                                                                                    
                                                                                                                                                                                              
