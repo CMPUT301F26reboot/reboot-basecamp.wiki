@@ -26,5 +26,4 @@
 
 ### Adam
 - US 01.08.02 - COMPLETED
-- US 01.10.01 - WIP
-US 
+- US 01.10.01 - COMPLETED
