@@ -180,16 +180,21 @@
 | ------------- | ------------- |                                                                                                                                                          
 | Inherits responsibilities from DatabaseModel <br>Gives Owner ability to send a notification to all lottery entrants in the waitlist | DatabaseModel <br>Lottery <br>Notifications |              
                                                                                                                                                                                              
-## OwnerNotifLogViewModel                                                                                                                                                                  
-                                                                                                                                                                                             | Responsibilities | Cooperators |                                                                                                                                                         
-| ------------- | ------------- |                                                                                                                                                          
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view the notifications the owner has sent <br>Searches the sent notifications by keyword <br>Gets the name of the lottery each notification was sent for | DatabaseModel <br>Notifications <br>Lottery | 
 
+## OwnerNotifLogViewModel
+
+| Responsibilities | Cooperators |
+| --- | --- |
+| Inherits responsibilities from DatabaseModel | DatabaseModel |
+| Gives Owner screens the ability to view notifications sent by the owner | Owner screens |
+| Searches sent notifications by keyword | Notifications |
+| Gets the name of the lottery associated with each notification | Lottery |
+                                                                                                                                                                
 ## AdminProfileViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view and manage Users and Owners <br>Handles Profile deletion requests (triggers confirmation dialogs) | DatabaseModel <br>Profile |
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view and manage Users and Owners <br>Handles Profile deletion requests| DatabaseModel <br>Profile |
 
 ## AdminListingViewModel
 
