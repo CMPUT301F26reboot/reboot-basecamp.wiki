@@ -121,9 +121,11 @@ Each lottery card displays registration dates, booking windows, winner rules, an
 
 <table>
 <tr>
-<td width="300" valign="top">
-
-<img width="280" alt="Owner lottery creation" src="P3-Assets/OwnerLotteryCreation.png"/>
+<td width="600" valign="top">
+<div align="center">
+<img width="280" alt="lottery-creation 1" src="https://github.com/user-attachments/assets/54c8861b-0f3e-4938-b34b-4f4c9dc6d320" />
+<img width="280" alt="Lottery-creation 2" src="https://github.com/user-attachments/assets/f05b15fc-7ef9-487d-868e-5b820b305249" />
+</div>
 </td>
 <td valign="top">
 The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows.
@@ -139,8 +141,11 @@ They can also set quotas, including the total number of winners to draw and an o
 
 <table>
 <tr>
-<td width="300" valign="top">
-<img width="280" alt="Owner Edit Lottery Draw Details" src="https://github.com/user-attachments/assets/c5c1aa18-7792-44e1-bd19-e840993bda9d" />
+<td width="600" valign="top">
+<div align="center">
+<img width="280" alt="edit lottery details" src="https://github.com/user-attachments/assets/6874181e-9fac-4b8d-a937-20898d0e2351" />
+<img width="280" alt="edit lottery details 2" src="https://github.com/user-attachments/assets/b04b855d-35ad-455b-88e6-22ba8d0bd796" />
+</div>
 </td>
 <td valign="top">
 The owner can modify the details of an existing lottery. They can update the lottery title, registration window, stay dates, winner quotas, and waitlist cap.
@@ -174,7 +179,7 @@ From this screen, the owner can directly message the reserving guest or reject t
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Send Notification" src="https://github.com/user-attachments/assets/f9a7b332-024e-4cd6-b268-9564fac80f47" />
+<img width="280" alt="owner send noti" src="https://github.com/user-attachments/assets/fd431463-e2be-4187-b84d-043247a3e1b6" />
 </td>
 <td valign="top">
 The owner can send broadcast push notifications to all entrants on a lottery waitlist for a specific campsite event.
@@ -189,7 +194,7 @@ The owner can send broadcast push notifications to all entrants on a lottery wai
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Notification History" src="https://github.com/user-attachments/assets/987707ae-b8e0-4613-aa56-175fefe34c18" />
+<img width="280" alt="owner noti history" src="https://github.com/user-attachments/assets/25d9d3d8-cc2c-40a0-ae37-522537251a36" />
 </td>
 <td valign="top">
 The owner can view a complete log of all notifications previously sent to waitlisted entrants or confirmed guests, including automatic notifications sent during draw events.
@@ -206,7 +211,7 @@ Each entry displays the target audience, timestamp, and message summary.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Lottery Waitlist" src="https://github.com/user-attachments/assets/5a8e6fea-83b9-432b-85d9-84975ef40d53" />
+<img width="280" alt="lottery waitlist" src="https://github.com/user-attachments/assets/a0d3f43c-ef0b-45fd-add2-6aa8d6d373a1" />
 </td>
 <td valign="top">
 The owner can view the complete list of entrants on the waitlist and send a notification to all of them.
@@ -289,7 +294,7 @@ User can view their profile information, and edit their profile picture, name, u
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserCampsiteSearchScreen" src="https://github.com/user-attachments/assets/6de04f96-f106-49c9-b697-a661207e7aee" />
+<img width="280" alt="search campsite screen" src="https://github.com/user-attachments/assets/5ad52985-77cc-45b9-be5a-4f1af60a16d1" />
 </td>
 <td valign="top">
 User can search for campsites by location, available dates, and occupancy. The resulting listing gives a summary of the campsite (name, location, rating, occupancy) and includes a photo. They can click on the resulting listings to view more details and to see lotteries associated with that campsite.
@@ -380,7 +385,7 @@ The user can cancel an upcoming reservation.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="image" src="https://github.com/user-attachments/assets/56207800-4585-451b-b551-517c55258866" />
+<img width="280" alt="user reservation details" src="https://github.com/user-attachments/assets/8e80df7d-04ed-4e5f-b044-1f825e091c95" />
 </td>
 <td valign="top">
 The user can view the details for an upcoming reservation
@@ -416,24 +421,6 @@ Once user has won a lottery and clicks "Claim" on their lotteries page, they can
 Once user receives notification or clicks on the won listing, they will be taken to this page to book the dates, or decline the offer. Once booked or declined they will receive a notification.
 <br><br>
 <b>User Stories:</b> US 01.04.01, US 01.04.03, US 01.05.01
-</td>
-</tr>
-</table>
-
-## UserLotteryWaitlist
-
-<table>
-<tr>
-<td width="300" valign="top">
-<img width="280" alt="UserLotteryWaitlistScreen (1)" src="https://github.com/user-attachments/assets/61fa29ca-7f2a-4b59-9943-15d2ddb0c62d" />
-</td>
-<td valign="top">
-## NOTE: We will likely remove this screen
-The user can view the details of the listing, including the lottery duration, summary info for the location, and the waitlist.
-<br><br>
-There is a button for the user to leave the waitlist.
-<br><br>
-<b>User stories:</b> US 01.02.01, US 01.02.02
 </td>
 </tr>
 </table>
@@ -478,7 +465,7 @@ User will receive notifications when they have:
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserNotifLogsScreen" src="https://github.com/user-attachments/assets/6824a3a9-0329-43f4-9f4f-be83421a0cf0" />
+<img width="280" alt="notification log" src="https://github.com/user-attachments/assets/2095495a-db1d-4dfc-9559-8a337e315f0f" />
 </td>
 <td valign="top">
 User can browse messages sent by campsite owners and view won and lost lotteries and other notifications. They can also opt out of receiving notifications.
@@ -495,7 +482,7 @@ User can browse messages sent by campsite owners and view won and lost lotteries
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminHomeScreen" src="https://github.com/user-attachments/assets/948b03df-372b-4b39-9165-59caa335f0ff" />
+<img width="280" alt="admin home" src="https://github.com/user-attachments/assets/6833679f-21f8-4a0f-a249-8eeb8df946b7" />
 </td>
 <td valign="top">
 Admin accounts' main screen, where they navigate to managing campsites, profiles, notifications, and messages. They can also impersonate a user or a campsite owner.
@@ -507,30 +494,12 @@ Choosing User or Campsite Owner under Impersonate switches the admin into that a
 </tr>
 </table>
 
-## AdminImpersonation
-
-<table>
-<tr>
-<td wid
-th="300" valign="top">
-<img width="280" alt="AdminImpersonateScreen" src="https://github.com/user-attachments/assets/737b20b7-6504-4c6d-8528-f8ade2299de1" />
-</td>
-<td valign="top">
-While impersonating, admin accounts will have a footer at the bottom prompting the admin to exit their impersonation.
-<br><br>
-Tapping "Exit impersonation" returns the admin to the Admin Home Screen.
-<br><br>
-<b>User Stories:</b> US 03.11.01
-</td>
-</tr>
-</table>
-
 ## AdminBrowseProfiles
 
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminProfilesScreen" src="https://github.com/user-attachments/assets/74e624cb-edcc-436b-bf85-09d148b7c9ac" />
+<img width="280" alt="admin browse profiles" src="https://github.com/user-attachments/assets/6c2e4579-0c74-4d3b-a5f2-9c1913c4dc84" />
 </td>
 <td valign="top">
 Admin can search for profiles by user or campsite owner. They can search by name/contact info, filter by account creation date, and delete the profile.
@@ -547,7 +516,7 @@ The tabs at the top switch between user profiles and campsite owner profiles.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminDeleteProfile" src="https://github.com/user-attachments/assets/5ff16e1b-7509-4a9d-a9b6-413fe7f74aa5" />
+<img width="280" alt="Screenshot_20261127_222254" src="https://github.com/user-attachments/assets/a86540a2-7215-4dfc-9759-50780bf8a410" />
 </td>
 <td valign="top">
 After selecting the delete button beside a user, or campsite owner who has violated the policies, they will be given a warning message for deletion.
@@ -598,7 +567,7 @@ Back cancels and returns to the list; Confirm permanently deletes the owner's pr
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminCampsitesScreen" src="https://github.com/user-attachments/assets/d23a3a59-436b-483b-a0a9-bd7163c5b2e3" />
+<img width="280" height="2424" alt="browse campsites" src="https://github.com/user-attachments/assets/d87482f2-1661-4d64-9f99-699bb220290f" />
 </td>
 <td valign="top">
 Admin can browse the current listings, where they can search by location and filter by date/occupancy. They can view the details of the listing or choose to delete the listing. They can also choose to browse by images.
@@ -616,7 +585,7 @@ The "Browse Images" tab switches from the listing view to an image-based view.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminDeleteCampsite" src="https://github.com/user-attachments/assets/7392dd5f-53d9-439c-9851-cfb2d958db2d" />
+<img width="280" alt="delete campsite" src="https://github.com/user-attachments/assets/d84b4187-b281-4371-9117-d4aa905fcf57" />
 </td>
 <td valign="top">
 After selecting the delete button beside a listing, they will be given a warning message for deletion.
@@ -633,7 +602,7 @@ Back cancels and returns to the list; Confirm permanently deletes the listing.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminImagesScreen" src="https://github.com/user-attachments/assets/84336a9f-9b52-4d1e-b277-faeb0fd52a88" />
+<img width="280" alt="browse images" src="https://github.com/user-attachments/assets/67175687-ba50-472a-a2a0-fca6b23ce9d9" />
 </td>
 <td valign="top">
 Since a listing may have multiple images, admin can choose to browse by image to simply remove the image as opposed to the whole campsite listing. Can search by location info and filter by dates/occupancy.
