@@ -1,32 +1,36 @@
-## Sprint 6
+# Sprint 6 Tasks:
+
+Jacob
+- US 03.11.01 - NEXT SPRINT
+- AdminHomeScreen - DONE BUT NOT REVIEWED
+- 02.09.01 - NEXT SPRINT
+- Setup Figma to have master composables and instances to save time
 
 
-### Joseph  
-- US 02.05.01 (automatic lottery draws) - COMPLETED  
-- US 01.07.02 (Entrant Cancellation Confirmation)  - COMPLETED  
-- US 01.05.01 (Entrant Reservation Confirmation)  - COMPLETED  
-- US 01.05.02 (Entrant Reservation Notification/CSV)  - COMPLETED  
-- US 01.03.01 (Entrant Lottery Won Notification) - COMPLETED  
-- US 01.03.02 (Entrant Lottery Loss Notification) - COMPLETED  
-- US 02.10.01 (Campsite Owner Notify Waitlist)  - COMPLETED  
-- US 02.10.02 (Campsite Owner Sent Notifications Log) - COMPLETED
-- US 03.08.01 (Admin Notification Logs)  - COMPLETED
+Nicholas
+- US 01.14.01 - DONE
+- US 02.12.01 - DONE
+- MessageScreen - DONE
 
-### Jeel
-- US 01.12.01 (Entrant QR Code Scan) - COMPLETED
-- US 02.02.01 (Owner QR Code Generation) - COMPLETED
-- ADMIN ID Setup ( COMPLETED - CONTRIBUTED TO JACOBS PR) 
-- OwnerID Setup ( UNDER REVIEW)
-- FIX Date/Calendar BUG (WORKING ON IT)
+Jeel
+- Consistent Themes - ACROSS ALL SCREENS - DONE BUT THE BACK BUTTONS NEED TO BE CONSISTENT WITH EACH OTHERS 
+- US 01.12.01  - TESTED BY TODAY NIGHT
+- US 02.01.03 - DONE
+- US 02.02.01 - MOVING TO NEXT SPRINT BUT SHOULD BE DONE BY TODAY NIGHT
+- US 02.04.06 - DONE 
 
-### Jacob
-- US 02.09.01 (under Review)
-- US 03.11.01 (Done)
-- literally whatever is left
+Adam
+- Review PR #119 - DONE 
+- Admin Profile/Reviews/Campsite deletion user stories - BLOCKED 
+- US 01.08.02  - MOVING TO NEXT SPRINT
 
-### Adam
-- US 01.08.02 - COMPLETED
-- US 01.10.01 - COMPLETED
-- US 03.07.01 - WIP
-- US 03.09.01 - WIP
-- US 03.10.01 - WIP
+Jonathan
+- OwnerReservationScreen  - MOVING TO THE NEXT SPRINT BUT WORKING ON GETTING THE FLOW CORRECT. 
+
+
+Joseph  
+- US 01.07.02 (Entrant Cancellation Confirmation) - MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.05.01 (Entrant Reservation Confirmation) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.05.02 (Entrant Reservation Notification/CSV) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.03.01 (Entrant Lottery Won Notification) -  MOVING TO THE NEXT SPRINT (Feature is important)
+- US 01.03.02 (Entrant Lottery Loss Notification) -  MOVING TO THE NEXT SPRINT (Feature is important)
