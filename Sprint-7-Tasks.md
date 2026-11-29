@@ -30,3 +30,6 @@
 - US 03.07.01 - WIP
 - US 03.09.01 - WIP
 - US 03.10.01 - WIP
+
+### Nicholas
+- US 03.08.01 (Admin Notification Logs)  - COMPLETED
