@@ -32,4 +32,4 @@
 - US 03.10.01 - WIP
 
 ### Nicholas
-- US 03.08.01 (Admin Notification Logs)  - COMPLETED
+- US 03.12.01 (Admin Message Logs)  - COMPLETED
