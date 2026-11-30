@@ -12,7 +12,7 @@
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="OwnerSignUpScreen" src="https://github.com/user-attachments/assets/0a18ec6d-0cb5-40a8-9fcf-77c1ab744284" />
+<img width="280" height="1242" alt="OwnerSignup" src="https://github.com/user-attachments/assets/cdf058a7-e6be-4f28-905d-7f44f158eea8" />
 </td>
 <td valign="top">
 If the device is not recognized, the owner is prompted to sign up. This collects their name, campsite name, email address and phone number.
