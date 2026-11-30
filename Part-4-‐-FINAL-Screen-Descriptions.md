@@ -143,8 +143,11 @@ They can also set quotas, including the total number of winners to draw and an o
 <tr>
 <td width="600" valign="top">
 <div align="center">
-<img width="280" alt="edit lottery details" src="https://github.com/user-attachments/assets/6874181e-9fac-4b8d-a937-20898d0e2351" />
-<img width="280" alt="edit lottery details 2" src="https://github.com/user-attachments/assets/b04b855d-35ad-455b-88e6-22ba8d0bd796" />
+
+<img width="280" height="550" alt="EditLottery1" src="https://github.com/user-attachments/assets/847a01fc-8d2c-4fdc-992c-d10a762b3eeb" />
+<img width="280" height="550" alt="EditLottery2" src="https://github.com/user-attachments/assets/d5c44183-b930-4427-a470-8530ad9d9255" />
+
+
 </div>
 </td>
 <td valign="top">
