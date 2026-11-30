@@ -115,6 +115,11 @@
 
 <img width="800" alt="Group 38" src="https://github.com/user-attachments/assets/33e4e9fd-6b52-46ad-a8e4-acf23daf1327" />
 
+# Entrant messages Owner 
+(US 01.14.01)
+
+<img width="600" height="1072" alt="Group 39 (1)" src="https://github.com/user-attachments/assets/70c6c6a6-323b-4681-9aa5-c4e93a0cb366" />
+
 ## QR Code Scanning 
 (US 01.12.01)
 
