@@ -73,12 +73,12 @@
 ## User Joining Lottery from search and campsite details
 (US 01.01.06, US 01.01.05)
 
-<img width="900" alt="Group 24" src="https://github.com/user-attachments/assets/b60f9ecd-822a-435b-8256-90efed582988" />
+<img width="900" alt="Group 28" src="https://github.com/user-attachments/assets/f974f2aa-f817-479d-a352-3379fb2fc215" />
 
 ## User Cancels Upcoming Reservation 
 (US 01.07.01)
 
-<img width="900" alt="Group 23" src="https://github.com/user-attachments/assets/a28b5c43-0f09-4216-ab74-354ec09b7acf" />
+<img width="900" alt="Group 29" src="https://github.com/user-attachments/assets/ab980228-b517-4a22-91dd-eba200f0584a" />
 
 ## User Checks Cancelled Reservation Notification 
 (US 01.07.02)
@@ -103,7 +103,7 @@
 ## User Views App Policies & Guidelines 
 (US 01.11.01)
 
-<img width="900" alt="Group 5" src="https://github.com/user-attachments/assets/d4439368-a831-4cea-a07b-02a027343282" />
+<img width="700" alt="Group 5" src="https://github.com/user-attachments/assets/d4439368-a831-4cea-a07b-02a027343282" />
 
 ## QR Code Scanning 
 (US 01.12.01)
@@ -113,7 +113,7 @@
 ## Notifications 
 (US 01.03.01, US 01.03.02, US 01.05.02)
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/38ee60bd-da75-4c0c-b6a2-3612350183ef" />
+<img width="400" height="1708" alt="Group 27" src="https://github.com/user-attachments/assets/28edd2ad-a3bb-487c-9b12-a68991cd05be" />
 
 # Admin Sequences
 
