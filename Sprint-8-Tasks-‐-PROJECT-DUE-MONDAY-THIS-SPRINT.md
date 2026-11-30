@@ -18,3 +18,11 @@
 - Sequence Diagrams - might help depending on time 
 - Updating Kdocs
 - Small bugs and issues faced 
+
+### Nick
+- Reviewed PRss
+- Fixed Occupancy Bug for UserCampsiteSearchScreen
+- Helped with UI Mockups
+- Helped with Sequence Diagrams
+- Added map to UserCampsiteDetailScreen
+- Made many small tweaks to functionality and ui of certain screens
