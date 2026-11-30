@@ -31,14 +31,29 @@ Clicking “here” takes them to the entrant account creation page.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="owner home" src="https://github.com/user-attachments/assets/b51f4043-b880-42a2-9c3c-c9f9b7eaa2f1" />
+<img width="280" height="550" alt="OwnerHome" src="https://github.com/user-attachments/assets/c8fca295-1383-445a-9ef2-0def894f9498" />
 </td>
 <td valign="top">
 From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
 <br><br>
-They do not need to manage their profile, so their profile button reveals their account info.
+profile button reveals their account info.
 <br><br>
 <b>User stories:</b> US 02.01.01, US 02.03.01, US 02.10.02
+</td>
+</tr>
+</table>
+
+## OwnerProfile
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" height="550" alt="OwnerProfile" src="https://github.com/user-attachments/assets/123ed5dc-512c-40a1-8e6e-c512a92d1fb0" />
+</td>
+<td valign="top">
+From their profile screen, they can see all their account info and option to delete account.
+<br><br>
+<b>User stories: none
 </td>
 </tr>
 </table>
