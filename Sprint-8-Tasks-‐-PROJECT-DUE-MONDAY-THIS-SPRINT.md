@@ -26,3 +26,9 @@
 - Helped with Sequence Diagrams
 - Added map to UserCampsiteDetailScreen
 - Made many small tweaks to functionality and ui of certain screens
+
+### Adam
+- Review open PRs and test
+- UML Diagram updates
+- Wiki updates
+- Admin profile filtering - FIXED
