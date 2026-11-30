@@ -345,7 +345,9 @@ The user can view all their active and past campsite reservations. They can filt
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="image" src="https://github.com/user-attachments/assets/1adfabf3-5a33-499d-8d8d-dae1a6b96550" />
+<img width="280" height="550" alt="EntrantReview1" src="https://github.com/user-attachments/assets/3e66e198-b80d-4cb9-aa9e-f25aff5228ad" />
+<img width="280" height="550" alt="EntrantReview2" src="https://github.com/user-attachments/assets/d29852c3-68a6-4f1c-bbfc-0a7c45fa6579" />
+
 </td>
 <td valign="top">
 The user can rate and review a campsite after completing their stay.
