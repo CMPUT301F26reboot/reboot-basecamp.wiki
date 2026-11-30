@@ -492,7 +492,7 @@ User can browse messages sent by campsite owners and view won and lost lotteries
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="admin home" src="https://github.com/user-attachments/assets/6833679f-21f8-4a0f-a249-8eeb8df946b7" />
+<img width="280" height="550" alt="AdminHome" src="https://github.com/user-attachments/assets/b552b14f-fbc7-475b-a15b-906656fcb6e8" />
 </td>
 <td valign="top">
 Admin accounts' main screen, where they navigate to managing campsites, profiles, notifications, and messages. They can also impersonate a user or a campsite owner.
