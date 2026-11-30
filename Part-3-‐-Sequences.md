@@ -43,7 +43,7 @@
 ## Owner Viewing Notifications 
 (US 02.10.02)
 
-<img width="900" alt="Group 19" src="https://github.com/user-attachments/assets/12e7afc2-bcc5-4a56-a4fe-4b7e42546b4b" />
+<img width="400" alt="Group 19" src="https://github.com/user-attachments/assets/12e7afc2-bcc5-4a56-a4fe-4b7e42546b4b" />
 
 ## Owner Registering a New Campsite 
 (US 02.01.01, US 02.01.02)
@@ -53,7 +53,7 @@
 ## Owner Generating a unique QR code 
 (US 02.02.01)
 
-<img width="600" alt="Group 40" src="https://github.com/user-attachments/assets/a4e91aa5-f8d2-496c-9c9b-46a5a3cf0d21" />
+<img width="400" alt="Group 40" src="https://github.com/user-attachments/assets/a4e91aa5-f8d2-496c-9c9b-46a5a3cf0d21" />
 
 # Entrant Sequences
 
@@ -95,7 +95,7 @@
 ## Entrant Looks at Past Reservations and Leaves Review/Rating 
 (US 01.06.02, US 01.13.01, US 01.13.02)
 
-<img width="900" alt="Group 26" src="https://github.com/user-attachments/assets/f43fc848-46db-4d85-afe8-b3777ca8347b" />
+<img width="500" alt="Group 26" src="https://github.com/user-attachments/assets/f43fc848-46db-4d85-afe8-b3777ca8347b" />
 
 ## Entrant Changes Profile and Notification Preferences 
 (US 01.07.03, US 01.08.01, US 01.10.01, US 01.08.02)
@@ -110,7 +110,7 @@
 ## Entrant leave waitlist
 (US 01.02.02)
 
-<img width="400" alt="Group 37" src="https://github.com/user-attachments/assets/9f88aab1-b94a-4277-b0da-ced443be6ef1" />
+<img width="300" alt="Group 37" src="https://github.com/user-attachments/assets/9f88aab1-b94a-4277-b0da-ced443be6ef1" />
 
 # Entrant confirmation of booking 
 (US 01.05.01, US 1.05.02)
@@ -120,7 +120,7 @@
 # Entrant messages Owner 
 (US 01.14.01)
 
-<img width="600" height="1072" alt="Group 39 (1)" src="https://github.com/user-attachments/assets/70c6c6a6-323b-4681-9aa5-c4e93a0cb366" />
+<img width="600" alt="Group 39 (1)" src="https://github.com/user-attachments/assets/70c6c6a6-323b-4681-9aa5-c4e93a0cb366" />
 
 ## QR Code Scanning 
 (US 01.12.01)
