@@ -4,13 +4,13 @@
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores campsite name, address, description, and maximum occupancy <br>Stores photos (Base64, the first is the cover photo), tags, and geolocation <br>Stores campsite rules and whether entrants must accept them before booking <br>Stores the average rating and number of reviews <br>Stores the owner of the campsite (owner ID and name) | Lottery <br>Profile <br>Reservation|
+| Stores campsite name, address, description, and maximum occupancy <br>Stores photos (Base64, the first is the cover photo), tags, and geolocation <br>Stores campsite rules and whether entrants must accept them before booking <br>Stores the average rating and number of reviews <br>Stores the owner of the campsite (owner ID and name) | Lottery <br>Profile <br>Reservation<br> Review|
 
 ## Lottery
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Stores a title, the reservable dates, and the application window (start and end) <br>Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants <br>Stores a selected list of profiles for winning entrants <br>Stores the waitlist capacity and the number of winners to draw <br>Adds an entrant to the waiting list<br> <br>Stores a list of campsites from other owners that were invited but haven't accepted yet <br>Stores whether the lottery has been cancelled | Listing <br>Profile <Draw> |
+| Stores a title, the reservable dates, and the application window (start and end) <br>Stores a list of campsites in the lottery <br>Stores a waiting list of profiles for waiting entrants <br>Stores a selected list of profiles for winning entrants <br>Stores the waitlist capacity and the number of winners to draw <br>Adds an entrant to the waiting list<br> <br>Stores a list of campsites from other owners that were invited but haven't accepted yet <br>Stores whether the lottery has been cancelled | Listing <br>Profile <br> Draw |
 
 ## Profile
 
@@ -40,7 +40,13 @@
                                                                                                                                                                                              
 | Responsibilities | Cooperators |                                                                                                                                                         
 | ------------- | ------------- |                                                                                                                                                          
-| Stores the message text <br>Stores the sender ID and receiver ID <br>Stores the time it was sent | Chat <br>Profile |                                                                    
+| Stores the message text <br>Stores the sender ID and receiver ID <br>Stores the time it was sent | Chat <br>Profile |
+
+## Review 
+                                                                                                                                                                                                                                                                                                             
+| Responsibilities | Cooperators |                                                                                                                                                                                                
+| ------------- | ------------- |                                                                                                                                                                                                 
+| Stores one entrant's rating (1 to 5) and written review of a campsite <br>Stores the campsite, the reservation it came from, and the entrant's ID and name <br>Stores the time it was written | isting <br>Reservatio<br>Profile <br>ReviewViewModel <br>AdminReviewsViewMode |                                                                    
                                                                                                                                                                                              
 ## MessageScreenViewModel                                                                                                                                                                  
                                                                                                                                                                                              
@@ -72,11 +78,17 @@
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Gives screens ability to view all Reservations or just current, past, or cancelled ones for a particular entrant or listing | DatabaseModel <br>Reservation <br>Listing <br>Profile |
 
+ ## ReviewViewModel
+                                                                                                                                                                                                                                                                                                      
+| Responsibilities | Cooperators |                                                                                                                                                                                                
+| ------------- | ------------- |                                                                                                                                                                                                 
+| Inherits responsibilities from ReservationsViewModel <br>Holds the star rating and review text being written <br>Checks whether a stay is over and hasn't been reviewed yet <br>Posts a Review, marks the reservation as rated, and updates the campsite's average rating and number of reviews| ReservationsViewModel <br>Review <br>Reservation <br>Listing <br>Profile |
+
 ## UserCampsiteSearchViewModel
 
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Filters all Listings by keyword, location, and selected dates <br>Tracks which dates the entrant is searching against | DatabaseModel <br>Listing <br>Lottery |
+| Inherits responsibilities from ListingViewModel <br>Filters all Listings by keyword, location, and selected dates <br>Tracks which dates the entrant is searching against | DatabaseModel <br>Listing <br>Lottery |
 
 ## UserProfileViewModel
 
@@ -131,12 +143,6 @@
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br>Holds the campsite-registration form state (photos, name, location, occupancy, description, rules, tags, geolocation) <br>Converts the selected photos to Base64 <br>Publishes the form as a new Listing <br>Updates the existing Listing if editing| DatabaseModel <br>Listing <br>MapViewModel <br>GeocodingViewModel |
-
-## OwnerReservationsViewModel
-
-| Responsibilities | Cooperators |
-| ------------- | ------------- |
-| Inherits responsibilities from DatabaseModel <br>Gives Owner screens ability to view their reservations <br>Gives Owner screens ability to view reservations on a single campsite <br>Gives Owner screens ability to view past, present, and cancelled reservations <br>Allows owner to reject a present reservation | DatabaseModel <br>Reservation <br>Listing <br>Profile |
 
 ## OwnerSendNotificationViewModel
 
@@ -223,6 +229,47 @@
 | Responsibilities | Cooperators |
 | ------------- | ------------- |
 | Inherits responsibilities from DatabaseModel <br> Gives Admin ability to view a campsite's images <br> Deletes a campsite image | DatabaseModel <br> Listing |
+
+## AdminReviewsViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view a campsite's reviews <br>Removes a rating and recalculates the campsite's average rating and number of reviews <br>Removes a review's text | DatabaseModel <br>Review <br>Listing |
+
+## AdminNotificationLogsViewModel
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Inherits responsibilities from DatabaseModel <br>Gives Admin ability to view every notification sent <br>Searches notifications by keyword <br>Gets the sender's name <br>Deletes a notification | DatabaseModel <br>Notifications <br>Profile |
+
+## OwnerCampsiteDetailsViewModel
+
+| Responsibilities | Cooperators |                                                                                                                                                                                                
+| ------------- | ------------- |                                                                                                                                                                                                 
+| Inherits responsibilities from ReservationsViewModel <br>Gives Owner screens ability to view one of their campsites <br>Shows the campsite's current, past and cancelled reservations <br>Gets the booked dates, the number of bookings and each guest's name | ReservationsViewModel <br>Listing <br>Reservation <br>Profile |                                                                                                                                  
+                                                                                                                                                                                                                                    
+## OwnerReservationDetailsViewModel
+                                                                                                                                                                                                                                                                                  
+| Responsibilities | Cooperators |                                                                                                                                                                                                
+| ------------- | ------------- |                                                                                                                                                                                                 
+| Inherits responsibilities from ReservationsViewModel <br>Gives Owner screens ability to view one reservation and the guest's profile <br>Lets the owner reject a current reservation | ReservationsViewModel <br>Reservation
                                                                                                                                   
-                                                                                                                                                                                                                         
+## TripOverviewViewModel
+
+| Responsibilities | Cooperators |                                                                                                                                                                                                
+| ------------- | ------------- |                                                                                                                                                                                                 
+| Finds the reservation and campsite for the Trip Overview <br>Keeps the countdown to check-in or check-out up to date <br>Loads the weather forecast for the booked days within the next 14 days | Reservation <br>Listing<br>WeatherProvider |
+
+## NotificationWatcher
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Listens for new notifications sent to this user <br>Shows each one on the phone once, unless it was already viewed or the user turned notifications off | Notifications <br>Profile |
+
+## TripNotifications
+
+| Responsibilities | Cooperators |
+| ------------- | ------------- |
+| Turns trip reminders on or off for a reservation <br>Reminds the entrant the day before the trip and on the morning of check-in <br>Skips the reminder if the reservation was cancelled | Reservation <br>TripOverviewViewModel |
+                                                                                                                                                                                                                        
                                                                                                                                                                                              
