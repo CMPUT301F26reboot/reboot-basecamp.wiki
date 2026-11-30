@@ -48,7 +48,7 @@ They do not need to manage their profile, so their profile button reveals their 
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Listings Screen" src="https://github.com/user-attachments/assets/c35fa9ce-ea85-4f9d-beb2-16a2059b437e" />
+<img width="280" height="550" alt="OwnerListingScreen" src="https://github.com/user-attachments/assets/07008072-4ab9-48b0-8114-688e4231d2e0" />
 </td>
 <td valign="top">
 The owner can view a list of their registered campsites. They can view the details for each campsite, edit its info, or access its unique QR code.
