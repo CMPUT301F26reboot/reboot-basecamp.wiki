@@ -389,21 +389,6 @@ The user can view the details for an upcoming reservation
 </tr>
 </table>
 
-## User Message Screen
-
-<table>
-<tr>
-<td width="300" valign="top">
-<img width="280" alt="user message screen" src="https://github.com/user-attachments/assets/127cc74b-b569-4e31-a7f1-4ee18e7e477f" />
-</td>
-<td valign="top">
-The user can message the owner for a reservation he has.
-<br><br>
-<b>User Stories:</b> US 01.14.01
-</td>
-</tr>
-</table>
-
 
 ## UserWonSelection
 
@@ -481,6 +466,21 @@ User will receive notifications when they have:
 User can browse messages sent by campsite owners and view won and lost lotteries and other notifications. They can also opt out of receiving notifications.
 <br><br>
 <b>User Stories:</b> US 01.05.02, US 01.03.01, US 01.03.02, US 01.07.02, US 01.10.01
+</td>
+</tr>
+</table>
+
+## Message Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="user message screen" src="https://github.com/user-attachments/assets/127cc74b-b569-4e31-a7f1-4ee18e7e477f" />
+</td>
+<td valign="top">
+The user can message the owner for a reservation they have and vice versa.
+<br><br>
+<b>User Stories:</b> US 01.14.01
 </td>
 </tr>
 </table>
