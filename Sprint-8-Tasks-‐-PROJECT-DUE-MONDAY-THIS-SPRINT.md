@@ -38,3 +38,4 @@
 
 ### Jonathan
 - US 01.13.02 Entrant Post Review
+- Owner Profile Screen
