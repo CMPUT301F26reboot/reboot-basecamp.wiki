@@ -665,14 +665,13 @@ Admin can browse messages sent from campsite owner to entrants who reserved thei
 <tr>
 <td width="600" valign="top">
 <div align="center">
-<img width="1080" height="2424" alt="Screenshot_20261129_183805" src="https://github.com/user-attachments/assets/47d7f760-7704-428b-b568-82e49ce31185" />
+<img width="280" alt="Screenshot_20261129_183805" src="https://github.com/user-attachments/assets/47d7f760-7704-428b-b568-82e49ce31185" />
 <img width="280" alt="Screenshot_20261129_164345" src="https://github.com/user-attachments/assets/b6a01cae-53d6-45e0-b6f7-593b5aba4265" />
 </div>
 </td>
 <td valign="top">
-Admin can browse messages sent from campsite owner to entrants who reserved their campsite. They can view the timestamp, the owner who sent the message, the recipient, and the message contents. They can also search by message and filter by date. Clicking recipient/owner name takes admin to their profile.
+Entrants can view a trip companion after they reserve a campsite they won. it shows everything from time to trip, weather forecas, directions, insert to the calendar, and trip notifcation 1 day before the trip.
 <br><br>
-<b>User Stories:</b> US 03.12.01
 </td>
 </tr>
 </table>
