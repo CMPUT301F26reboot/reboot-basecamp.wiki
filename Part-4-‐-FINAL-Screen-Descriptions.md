@@ -362,7 +362,8 @@ The user can rate and review a campsite after completing their stay.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="image" src="https://github.com/user-attachments/assets/540b7617-3602-45e2-8d8b-4e4ea3b23ccb" />
+<img width="280" height="500" alt="cancel11" src="https://github.com/user-attachments/assets/f6a22dd0-a84e-404d-a9fa-abcfe75a02a7" />
+
 </td>
 <td valign="top">
 The user can cancel an upcoming reservation.
