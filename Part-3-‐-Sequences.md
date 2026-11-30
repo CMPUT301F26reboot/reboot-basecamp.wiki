@@ -10,40 +10,47 @@
 ## Owner Sign Up
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/99f1bb62-f870-4e36-bcb6-8aa4e7442c45" />
 
-## Owner Viewing and Creating a Lottery 
-(US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/fa9fb464-acb5-49f7-b69c-800b5398f760" />
-  
+## Owner Viewing and Creating a Lottery 
+(US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07, US 02.04.08)
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/055aafcb-64d6-4b3b-8604-a7be25c3886a" />
+
+
 ## Owner Viewing Waitlist and Sending Message to Users 
 (US 02.09.01, US 02.10.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/b4f33053-5354-47a4-af18-35601a3fd991" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e9c6d513-01de-4cd7-bcb0-b0c2f14bdef2" />
+
 
 ## Owner Editing Lottery 
 (US 02.04.06)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/817eb83c-cd4e-42bb-a4b2-5894e5975b8a" />
+<img width= "900" alt="Group 16" src="https://github.com/user-attachments/assets/69812556-0e90-4d85-b8fb-9c10d6262b5e" />
 
-## Owner Editing and Registering Campsite 
+
+## Owner Editing and Saving updated campsite 
 (US 02.01.01, US 02.01.02, US 02.11.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/ae109373-b17d-444f-955d-9316c4f06585" />
+<img width="900" alt="Group 17" src="https://github.com/user-attachments/assets/9d9f9fbd-d658-4510-a355-a25bf87711c4" />
+
 
 ## Owner Viewing Campsite Reservation 
 (US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03,US 02.12.01, US 02.08.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/57c2ba59-c030-404e-b606-a4543b9bd665" />
+<img width="900" alt="Group 18" src="https://github.com/user-attachments/assets/f64ae0e8-c467-41f8-bbca-6178d452be13" />
+
 
 ## Owner Viewing Notifications 
 (US 02.10.02)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/f888932a-9d9b-472f-9add-83f5eefe0ad4" />
+<img width="900" alt="Group 19" src="https://github.com/user-attachments/assets/12e7afc2-bcc5-4a56-a4fe-4b7e42546b4b" />
+
 
 ## Owner Registering a New Campsite 
 (US 02.01.01, US 02.01.02)
 
-<img width="900" alt="Group 12" src="https://github.com/user-attachments/assets/1a9e0f67-cd74-41b8-9684-dd2c03dbf5b1" />
+<img width="900" alt="Group 20" src="https://github.com/user-attachments/assets/694b8fd8-593b-46f6-92f8-738edabedb47" />
 
 
 # User Sequences
