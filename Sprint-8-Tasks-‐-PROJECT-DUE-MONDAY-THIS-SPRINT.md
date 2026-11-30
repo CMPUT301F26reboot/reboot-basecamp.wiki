@@ -6,6 +6,7 @@
 - Update the code base to have consistent names
 - Helped Jeel to make sure Mockups are updated.
 - Helped with UML diagrams
+- Intent tests - Entrant
 
 
 ### Jeel
@@ -18,6 +19,7 @@
 - Sequence Diagrams - might help depending on time 
 - Updating Kdocs
 - Small bugs and issues faced 
+- Intent Tests - owner
 
 ### Nick
 - Reviewed PRss
@@ -32,3 +34,7 @@
 - UML Diagram updates
 - Wiki updates
 - Admin profile filtering - FIXED
+- Intent Tests - Admin
+
+### Jonathan
+- US 01.13.02 Entrant Post Review
