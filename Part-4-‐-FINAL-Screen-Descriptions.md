@@ -282,7 +282,8 @@ User can view their profile information, and edit their profile picture, name, u
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="search campsite screen" src="https://github.com/user-attachments/assets/5ad52985-77cc-45b9-be5a-4f1af60a16d1" />
+<img width="280" height="550" alt="EntrantSearch" src="https://github.com/user-attachments/assets/6ac38882-9e64-4e24-a82e-86ca0532e5c4" />
+
 </td>
 <td valign="top">
 User can search for campsites by location, available dates, and occupancy. The resulting listing gives a summary of the campsite (name, location, rating, occupancy) and includes a photo. They can click on the resulting listings to view more details and to see lotteries associated with that campsite.
