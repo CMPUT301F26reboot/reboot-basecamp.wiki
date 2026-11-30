@@ -19,7 +19,7 @@ If the device is not recognized, the owner is prompted to sign up. This collects
 <br><br>
 Because they are recognized by their device, they don't need a password. The username is only for display purposes.
 <br><br>
-Clicking “here” takes them to the user account creation page.
+Clicking “here” takes them to the entrant account creation page.
 <br><br>
 <b>User stories:</b> US 01.09.01, US 01.11.01 
 </td>
