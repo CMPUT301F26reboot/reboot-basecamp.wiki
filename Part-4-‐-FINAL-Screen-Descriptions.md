@@ -659,7 +659,7 @@ Admin can browse messages sent from campsite owner to entrants who reserved thei
 </tr>
 </table>
 
-## AdminMessageLog
+## Trip Companion Screen - Bonus Feature
 
 <table>
 <tr>
