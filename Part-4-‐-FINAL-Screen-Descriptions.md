@@ -224,22 +224,6 @@ The owner can view the complete list of entrants on the waitlist and send a noti
 </tr>
 </table>
 
-## Map
-
-<table>
-<tr>
-<td width="300" valign="top">
-<img width="280" alt="MapScreen" src="https://github.com/user-attachments/assets/8668c4eb-6324-44cc-aeb6-0f79cc78fdbe" />
-</td>
-<td valign="top">
-Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map. 
-<br>
-<br><br>
-<b>User stories:</b> US 02.01.02, US 01.01.04 
-</td>
-</tr>
-</table>
-
 # User UI
 
 
