@@ -10,48 +10,49 @@
 ## Owner Sign Up
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/99f1bb62-f870-4e36-bcb6-8aa4e7442c45" />
 
-
 ## Owner Viewing and Creating a Lottery 
 (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07, US 02.04.08)
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/055aafcb-64d6-4b3b-8604-a7be25c3886a" />
 
-
 ## Owner Viewing Waitlist and Sending Message to Users 
-(US 02.09.01, US 02.10.01)
+(US 02.09.01, US 02.10.01, US 02.05.01)
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e9c6d513-01de-4cd7-bcb0-b0c2f14bdef2" />
-
 
 ## Owner Editing Lottery 
 (US 02.04.06)
 
 <img width= "900" alt="Group 16" src="https://github.com/user-attachments/assets/69812556-0e90-4d85-b8fb-9c10d6262b5e" />
 
-
 ## Owner Editing and Saving updated campsite 
-(US 02.01.01, US 02.01.02, US 02.11.01)
+(US 02.01.03, US 02.01.02, US 02.11.01, US 02.03.01)
 
 <img width="900" alt="Group 17" src="https://github.com/user-attachments/assets/9d9f9fbd-d658-4510-a355-a25bf87711c4" />
 
-
 ## Owner Viewing Campsite Reservation 
-(US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03,US 02.12.01, US 02.08.01)
+(US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03, US 02.01.04)
 
 <img width="900" alt="Group 18" src="https://github.com/user-attachments/assets/f64ae0e8-c467-41f8-bbca-6178d452be13" />
 
+## Owner messaging and rejecting a reservation
+(US 02.08.01, US 02.12.01)
+<img width="600" alt="Group 42" src="https://github.com/user-attachments/assets/fff3667e-64a3-459f-a82c-80d206c07928" />
 
 ## Owner Viewing Notifications 
 (US 02.10.02)
 
 <img width="900" alt="Group 19" src="https://github.com/user-attachments/assets/12e7afc2-bcc5-4a56-a4fe-4b7e42546b4b" />
 
-
 ## Owner Registering a New Campsite 
 (US 02.01.01, US 02.01.02)
 
 <img width="900" alt="Group 20" src="https://github.com/user-attachments/assets/694b8fd8-593b-46f6-92f8-738edabedb47" />
 
+## Owner Generating a unique QR code 
+(US 02.02.01)
+
+<img width="600" alt="Group 40" src="https://github.com/user-attachments/assets/a4e91aa5-f8d2-496c-9c9b-46a5a3cf0d21" />
 
 # Entrant Sequences
 
