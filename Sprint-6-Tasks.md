@@ -20,7 +20,7 @@ Jeel
 - US 02.04.06 - DONE 
 
 Adam
-- Review PR #119 - DONE 
+- Review Open PRs (#119, etc) - DONE 
 - Admin Profile/Reviews/Campsite deletion user stories - BLOCKED 
 - US 01.08.02  - MOVING TO NEXT SPRINT
 
