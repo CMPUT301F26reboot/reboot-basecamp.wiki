@@ -659,10 +659,11 @@ Admin can view a log of all notifications sent to users. They can search for not
 
 <table>
 <tr>
-<td width="300" valign="top">
+<td width="600" valign="top">
+<div align="center">
 <img width="280" height="550" alt="AdminMessageLog" src="https://github.com/user-attachments/assets/cc47a4f5-9572-4540-9511-2881d4e930d5" />
 <img width="280" height="550" alt="AdminMessageLog2" src="https://github.com/user-attachments/assets/3cf1b105-384c-496c-a89e-8a9e0f12483d" />
-
+</div>
 </td>
 <td valign="top">
 Admin can browse messages sent from campsite owner to entrants who reserved their campsite. They can view the timestamp, the owner who sent the message, the recipient, and the message contents. Clicking the message card takes them to the full conversation.
