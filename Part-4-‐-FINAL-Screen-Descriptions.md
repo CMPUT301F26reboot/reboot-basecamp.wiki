@@ -378,7 +378,8 @@ The user can cancel an upcoming reservation.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="user reservation details" src="https://github.com/user-attachments/assets/8e80df7d-04ed-4e5f-b044-1f825e091c95" />
+<img width="280" height="550" alt="Pembina" src="https://github.com/user-attachments/assets/d8940c74-bf28-4f92-8fbe-454fea7293bb" />
+
 </td>
 <td valign="top">
 The user can view the details for an upcoming reservation
