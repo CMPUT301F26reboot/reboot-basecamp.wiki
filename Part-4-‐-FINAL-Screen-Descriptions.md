@@ -666,7 +666,7 @@ Admin can browse messages sent from campsite owner to entrants who reserved thei
 <td width="600" valign="top">
 <div align="center">
 <img width="280" alt="Screenshot_20261129_183805" src="https://github.com/user-attachments/assets/47d7f760-7704-428b-b568-82e49ce31185" />
-<img width="280" alt="Screenshot_20261129_164345" src="https://github.com/user-attachments/assets/b6a01cae-53d6-45e0-b6f7-593b5aba4265" />
+<img width="280" alt="Screenshot_20261129_184356" src="https://github.com/user-attachments/assets/0af00eb1-cf3f-4ade-b609-e712b2d1812e" />
 </div>
 </td>
 <td valign="top">
