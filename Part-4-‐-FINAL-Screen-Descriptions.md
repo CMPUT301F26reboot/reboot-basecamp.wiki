@@ -232,7 +232,8 @@ The owner can view the complete list of entrants on the waitlist and send a noti
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserSignUpScreen" src="https://github.com/user-attachments/assets/8b1af97a-766b-429f-ad7c-42012fee6c1a" />
+<img width="280" height="550" alt="entrantsignup" src="https://github.com/user-attachments/assets/0e41e388-19c8-4694-b11b-e7ed36dea5fd" />
+
 </td>
 <td valign="top">
 If the device is not recognized, the user is prompted to sign up. This collects their name, username, email address and phone number.
