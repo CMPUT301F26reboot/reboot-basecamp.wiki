@@ -120,12 +120,12 @@
 ## Admin Impersonating Owner and Sign Out 
 (US 03.11.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/d8006a35-31ad-4369-8404-0117ec421cd2" />
+<img width="900" alt="Group 36" src="https://github.com/user-attachments/assets/fb4fd94a-ad0d-422e-89f7-7e99e188e938" />
 
 ## Admin Impersonating User 
 (US 03.11.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/b97421b4-6308-4145-9a78-c9cedefaecc7" />
+<img width="900" alt="Group 35" src="https://github.com/user-attachments/assets/22be9ca8-357f-476a-a579-4292c6c7cd75" />
 
 ## Admin Delete User Profile 
 (US 03.02.01, US 03.05.01)
@@ -140,19 +140,19 @@
 ## Admin Browse + Remove Campsite 
 (US 03.04.01, US 03.01.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/e92a9815-77b9-4f52-a697-583eb3e517f3" />
+<img width="900" alt="Group 33" src="https://github.com/user-attachments/assets/9b769fe3-c30a-49d3-8e90-1809df0c5fd3" />
 
 ## Admin Browse + Remove Images 
 (US 03.06.01, US 03.03.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/46c44b7f-c270-496f-8839-ff163b1aa654" />
+<img width="900" alt="Group 32" src="https://github.com/user-attachments/assets/6e723673-100b-4344-a1f3-2b1265dd94be" />
 
-## Admin View Notification Log 
+## Admin View Notification Log and delete
 (US 03.08.01)
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/9fb410fe-2ff0-4382-b180-e6e16418450e" />
+<img width="400" alt="Group 31" src="https://github.com/user-attachments/assets/3ae96667-25cf-4799-8e93-facf745258da" />
 
 ## Admin View Messages Log 
 (US 03.12.01)
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/e6c4d480-9316-45d0-935b-d179b580c296" />
+<img width="400" alt="Group 30" src="https://github.com/user-attachments/assets/2c874bc5-f8ae-4ded-9401-cdb4a241a481" />
