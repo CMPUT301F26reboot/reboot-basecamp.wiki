@@ -63,37 +63,37 @@
 ## User Searching for Campsite 
 (US 01.01.01, US 01.01.02, US 01.01.03)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/fb23b4be-daa4-4748-8bb4-426777cc386f" />
+<img width="900" alt="Group 21" src="https://github.com/user-attachments/assets/c7cd7008-e9d3-4d19-92d5-815d06b3f70e" />
 
 ## User Wins Lottery and Reserves Campsite 
 (US 01.04.02, US 01.04.01, US 01.04.03, US 01.05.01, US 01.05.02)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/6599111d-b61c-43d7-a601-78f7c1842d62" />
+<img width="900" alt="Group 22" src="https://github.com/user-attachments/assets/9fc5ad63-1d36-47af-ad1b-88b49683d158" />
 
 ## User Joining Lottery from search and campsite details
 (US 01.01.06, US 01.01.05)
 
-<img width="900" alt="Group 8 (1)" src="https://github.com/user-attachments/assets/994ce785-f3eb-441d-a5f5-d307d1a320ee" />
+<img width="900" alt="Group 24" src="https://github.com/user-attachments/assets/b60f9ecd-822a-435b-8256-90efed582988" />
 
 ## User Cancels Upcoming Reservation 
 (US 01.07.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/d477f311-dca3-4e32-a498-cfa61ccd84a9" />
+<img width="900" alt="Group 23" src="https://github.com/user-attachments/assets/a28b5c43-0f09-4216-ab74-354ec09b7acf" />
 
 ## User Checks Cancelled Reservation Notification 
 (US 01.07.02)
 
 <img width="900" alt="img" src="https://github.com/user-attachments/assets/47eac6ea-16d2-4b16-b7c5-2a763e4fd5df" />
 
-## User Looks at Upcoming Reservation Details 
+## User Looks at Upcoming Reservation Details and Trip Overview/Companion
 (US 01.06.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/c2c357f7-0287-453a-b151-efe87be2ade8" />
+<img width="900" alt="Group 25" src="https://github.com/user-attachments/assets/5423b78f-dd02-4b1a-9cc0-ae63858b7399" />
 
-## User Looks at Past Reservations and Leaves Review 
+## User Looks at Past Reservations and Leaves Review/Rating 
 (US 01.06.02, US 01.13.01)
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/6841585e-8ba4-4a21-9a73-e41c77ca84be" />
+<img width="900" alt="Group 26" src="https://github.com/user-attachments/assets/f43fc848-46db-4d85-afe8-b3777ca8347b" />
 
 ## User Changes Profile and Notification Preferences 
 (US 01.07.03, US 01.08.01, US 01.10.01)
@@ -109,10 +109,6 @@
 (US 01.12.01)
 
 <img width="400" alt="Group 9 (1)" src="https://github.com/user-attachments/assets/dd59036a-4ab2-4c66-b902-d430c6a28d2e" />
-
-
-## Map
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/20a29c3b-b56d-4520-a5f0-0f78a51ee2ee" />
 
 ## Notifications 
 (US 01.03.01, US 01.03.02, US 01.05.02)
