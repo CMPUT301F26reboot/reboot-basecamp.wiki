@@ -31,7 +31,7 @@ Clicking “here” takes them to the user account creation page.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280"alt="Owner Home Screen" src="https://github.com/user-attachments/assets/4ed15869-3753-4a83-a5e7-d39da160a66b" />
+<img width="280" alt="owner home" src="https://github.com/user-attachments/assets/b51f4043-b880-42a2-9c3c-c9f9b7eaa2f1" />
 </td>
 <td valign="top">
 From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
@@ -105,7 +105,7 @@ It also lists active reservations (e.g., guest names, dates, and group sizes), p
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="Owner Lotteries List" src="https://github.com/user-attachments/assets/8700be0a-65d4-4203-af2c-05e43a005bd1" />
+<img width="280" alt="owner lottery list" src="https://github.com/user-attachments/assets/880ed3e1-ecf6-428b-bae6-68ea1bbf6e7a" />
 </td>
 <td valign="top">
 The owner can view and manage all their campsite lottery events, filtered by status (Active, Completed, Cancelled).
@@ -514,12 +514,12 @@ Choosing User or Campsite Owner under Impersonate switches the admin into that a
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="admin browse profiles" src="https://github.com/user-attachments/assets/6c2e4579-0c74-4d3b-a5f2-9c1913c4dc84" />
+<img width="280" alt="admin browse profiles" src="https://github.com/user-attachments/assets/f23e67b2-fecb-4226-b7b5-4ae9b8ab2cbc" />
 </td>
 <td valign="top">
-Admin can search for profiles by user or campsite owner. They can search by name/contact info, filter by account creation date, and delete the profile.
+Admin can search for profiles by user or campsite owner. They can search by name and delete the profile.
 <br><br>
-The tabs at the top switch between user profiles and campsite owner profiles.
+The tabs at the top switch between all profiles and campsite owner profiles.
 <br><br>
 <b>User Stories:</b> US 03.05.01
 </td>
@@ -548,10 +548,10 @@ Back cancels and returns to the list; Confirm permanently deletes the profile.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminOwnerProfilesScreen" src="https://github.com/user-attachments/assets/f61a4ae6-ca4e-4967-b085-3d07632a13c7" />
+<img width="280" alt="Screenshot_20261129_183257" src="https://github.com/user-attachments/assets/5be802f2-067f-491e-8ec3-73f3f08b59d2" />
 </td>
 <td valign="top">
-Admin can browse campsite owner profiles after switching to the "Browse Campsite Owners" tab. They can search by name/contact info, filter by account creation date, and delete an owner's profile.
+Admin can browse campsite owner profiles after switching to the "Owners" tab. They can search by name and delete an owner's profile.
 <br><br>
 The delete button beside an owner opens a warning message for deletion.
 <br><br>
@@ -565,7 +565,7 @@ The delete button beside an owner opens a warning message for deletion.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminOwnerDeleteProfile" src="https://github.com/user-attachments/assets/c5cc45aa-2d83-4383-8d87-efecf5823430" />
+<img width="280" alt="admin delete owner profile" src="https://github.com/user-attachments/assets/3c8fc4ad-eba6-4231-a5d1-3e5b2a414b61" />
 </td>
 <td valign="top">
 After selecting the delete button beside a campsite owner who has violated the policies, the admin is given a warning message for deletion.
@@ -649,7 +649,25 @@ Admin can view a log of all notifications sent to users. They can search for not
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="AdminMessageLogsScreen" src="https://github.com/user-attachments/assets/407bb48e-42d5-4470-b4dd-cbdfd8b3c48f" />
+<img width="280" alt="Screenshot_20261129_164345" src="https://github.com/user-attachments/assets/b6a01cae-53d6-45e0-b6f7-593b5aba4265" />
+</td>
+<td valign="top">
+Admin can browse messages sent from campsite owner to entrants who reserved their campsite. They can view the timestamp, the owner who sent the message, the recipient, and the message contents. They can also search by message and filter by date. Clicking recipient/owner name takes admin to their profile.
+<br><br>
+<b>User Stories:</b> US 03.12.01
+</td>
+</tr>
+</table>
+
+## AdminMessageLog
+
+<table>
+<tr>
+<td width="600" valign="top">
+<div align="center">
+<img width="1080" height="2424" alt="Screenshot_20261129_183805" src="https://github.com/user-attachments/assets/47d7f760-7704-428b-b568-82e49ce31185" />
+<img width="280" alt="Screenshot_20261129_164345" src="https://github.com/user-attachments/assets/b6a01cae-53d6-45e0-b6f7-593b5aba4265" />
+</div>
 </td>
 <td valign="top">
 Admin can browse messages sent from campsite owner to entrants who reserved their campsite. They can view the timestamp, the owner who sent the message, the recipient, and the message contents. They can also search by message and filter by date. Clicking recipient/owner name takes admin to their profile.
