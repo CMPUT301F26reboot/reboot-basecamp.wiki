@@ -359,10 +359,11 @@ The user can view all their active and past campsite reservations. They can filt
 
 <table>
 <tr>
-<td width="300" valign="top">
+<td width="600" valign="top">
+<div align="center">
 <img width="280" height="550" alt="EntrantReview1" src="https://github.com/user-attachments/assets/3e66e198-b80d-4cb9-aa9e-f25aff5228ad" />
 <img width="280" height="550" alt="EntrantReview2" src="https://github.com/user-attachments/assets/d29852c3-68a6-4f1c-bbfc-0a7c45fa6579" />
-
+</div>
 </td>
 <td valign="top">
 The user can rate and review a campsite after completing their stay.
@@ -524,7 +525,7 @@ Choosing User or Campsite Owner under Impersonate switches the admin into that a
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="admin browse profiles" src="https://github.com/user-attachments/assets/f23e67b2-fecb-4226-b7b5-4ae9b8ab2cbc" />
+<img width="280" alt="WhatsApp Image 2026-11-30 at 3 35 20 PM (1)" src="https://github.com/user-attachments/assets/79a53587-d969-4b4e-bb8e-5f10562af69d"/>
 </td>
 <td valign="top">
 Admin can search for profiles by user or campsite owner. They can search by name and delete the profile.
@@ -592,7 +593,7 @@ Back cancels and returns to the list; Confirm permanently deletes the owner's pr
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="browse campsites" src="https://github.com/user-attachments/assets/d87482f2-1661-4d64-9f99-699bb220290f" />
+<img width="300" alt="WhatsApp Image 2026-11-30 at 3 35 20 PM (2)" src="https://github.com/user-attachments/assets/b69d9135-ddc2-4ab9-aeac-2f6a33f0ecf9" />
 </td>
 <td valign="top">
 Admin can browse the current listings, where they can search by location and filter by date/occupancy. They can view the details of the listing or choose to delete the listing. They can also choose to browse by images.
