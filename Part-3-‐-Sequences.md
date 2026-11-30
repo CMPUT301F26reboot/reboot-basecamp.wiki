@@ -113,7 +113,7 @@
 ## Notifications 
 (US 01.03.01, US 01.03.02, US 01.05.02)
 
-<img width="400" height="1708" alt="Group 27" src="https://github.com/user-attachments/assets/28edd2ad-a3bb-487c-9b12-a68991cd05be" />
+<img width="400" alt="Group 27" src="https://github.com/user-attachments/assets/28edd2ad-a3bb-487c-9b12-a68991cd05be" />
 
 # Admin Sequences
 
