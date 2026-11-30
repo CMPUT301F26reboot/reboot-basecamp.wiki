@@ -37,7 +37,8 @@
 
 ## Owner messaging and rejecting a reservation
 (US 02.08.01, US 02.12.01)
-<img width="600" alt="Group 42" src="https://github.com/user-attachments/assets/fff3667e-64a3-459f-a82c-80d206c07928" />
+
+<img width="400" alt="Group 42" src="https://github.com/user-attachments/assets/fff3667e-64a3-459f-a82c-80d206c07928" />
 
 ## Owner Viewing Notifications 
 (US 02.10.02)
