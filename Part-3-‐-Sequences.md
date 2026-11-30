@@ -86,17 +86,17 @@
 <img width="900" alt="img" src="https://github.com/user-attachments/assets/47eac6ea-16d2-4b16-b7c5-2a763e4fd5df" />
 
 ## Entrant Looks at Upcoming Reservation Details and Trip Overview/Companion
-(US 01.06.01)
+(US 01.06.01, US 01.07.01)
 
 <img width="900" alt="Group 25" src="https://github.com/user-attachments/assets/5423b78f-dd02-4b1a-9cc0-ae63858b7399" />
 
 ## Entrant Looks at Past Reservations and Leaves Review/Rating 
-(US 01.06.02, US 01.13.01)
+(US 01.06.02, US 01.13.01, US 01.13.02)
 
 <img width="900" alt="Group 26" src="https://github.com/user-attachments/assets/f43fc848-46db-4d85-afe8-b3777ca8347b" />
 
 ## Entrant Changes Profile and Notification Preferences 
-(US 01.07.03, US 01.08.01, US 01.10.01)
+(US 01.07.03, US 01.08.01, US 01.10.01, US 01.08.02)
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9525d618-bb7c-4854-ba67-91ca592112bd" />
 
