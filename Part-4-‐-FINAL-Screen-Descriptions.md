@@ -108,7 +108,7 @@ They can also write campsite descriptions and mandatory rules/policies, add tags
 <td valign="top">
 The owner can view details for a specific registered campsite, including its location, occupancy limits, description, and an interactive availability calendar showing reserved vs. unbooked dates.
 <br><br>
-It also lists active reservations (e.g., guest names, dates, and group sizes), providing access to manage, message, or reject bookings.
+It also lists active reservations (e.g., guest names, dates), providing access to manage, message, or reject bookings.
 <br><br>
 <b>User stories:</b> US 02.01.04, US 02.06.01
 </td>
@@ -659,8 +659,8 @@ Admin can view a log of all notifications sent to users. They can search for not
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="559" height="1243" alt="AdminMessageLog" src="https://github.com/user-attachments/assets/cc47a4f5-9572-4540-9511-2881d4e930d5" />
-<img width="557" height="1241" alt="AdminMessageLog2" src="https://github.com/user-attachments/assets/3cf1b105-384c-496c-a89e-8a9e0f12483d" />
+<img width="280" height="550" alt="AdminMessageLog" src="https://github.com/user-attachments/assets/cc47a4f5-9572-4540-9511-2881d4e930d5" />
+<img width="280" height="550" alt="AdminMessageLog2" src="https://github.com/user-attachments/assets/3cf1b105-384c-496c-a89e-8a9e0f12483d" />
 
 </td>
 <td valign="top">
